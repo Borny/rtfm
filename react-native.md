@@ -421,9 +421,9 @@ Will accept only one screen at a time and will not allow to go back to the main 
 TextInput
 KeyboardAvoidingView
 
-### TextInput :
+### TextInput in forms
 
-#### Properties
+#### Form TextInput properties
 
 - onChangeText={() => {}}
 - onKeyChange={}: Triggers an event on each key press
@@ -435,7 +435,7 @@ KeyboardAvoidingView
 - onEndEditing={() => console.log('onEndEditing')}
 - onSubmitEditing={() => console.log('onSubmitEditing')}
 
-#### Validations
+#### Form TextInput validations
 
 Add a validation function to the onChangeText property:
 
@@ -492,7 +492,7 @@ npm install --save @react-native-community/masked-view
 
 Specifies the number of decimal places
 
-### ScreenOrientation
+### ScreenOrientation (methods)
 
 See the _EXPO_ section
 

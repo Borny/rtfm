@@ -61,10 +61,10 @@ Current branch
 
 ## Log
 
-- [log](#log-1)
+- [git log](#git-log)
 - [reflog](#reflog)
 
-### log
+### git log
 
 Logs the commits starting with the latest  
 `git log`

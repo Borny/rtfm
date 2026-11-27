@@ -46,10 +46,10 @@ They range from 0.0.0.0 to 255.255.255.255
 
 ## SSH-agent
 
-- [About](#about-1)
+- [About SSH-agent](#about-ssh-agent)
 - [Set up](#set-up)
 
-### About
+### About SSH-agent
 
 Helper program for sign in. It will require the user to sign in only once.  
 SSH-Agent opens up a socket over which the client and the user can exchange the signed data.
@@ -72,11 +72,11 @@ To install the open source ssh client:
 
 ## SSH Server
 
-- [About](#about-2)
+- [About the SSH server](#about-the-ssh-server)
 - [Install](#install)
 - [Available commands](#available-commands)
 
-### About
+### About the SSH server
 
 The SSH Server will allow the device to be connected **to** like a server. It is not installed by default on Linux.  
 It can be thought of as a _Web Server_. It will handle the oncoming connection requests.

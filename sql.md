@@ -180,20 +180,20 @@ Files are **NOT** stored in a database as they are not primitive types. Instead 
 
 ## Create
 
-- [Database](#database)
-- [Table](#table)
+- [Create a database](#create-a-database)
+- [Create a table](#create-a-table)
 - [Default values](#default-values)
 - [NOT NULL](#not-null)
 - [Generated Columns](#generated-columns)
 
-### Database
+### Create a database
 
 `CREATE DATABASE <ddName>`
 
 Use `IF NOT EXISTS` to avoid errors:  
 `CREATE DATABASE IF NOT EXISTS <dbName>`
 
-### Table
+### Create a table
 
 ```sql
 CREATE TABLE <table-name> (
@@ -261,15 +261,15 @@ CREATE TABLE users (
 
 ## Delete/Drop
 
-- [Database](#database-1)
-- [Table](#table-1)
+- [Drop a database](#drop-a-database)
+- [Drop a table](#drop-a-table)
 
-### Database
+### Drop a database
 
 To delete a Database and all its data:  
 `DROP DATABASE <database-name>`
 
-### Table
+### Drop a table
 
 To delete a Table and all its data:  
 `DROP TABLE <table-name>`
@@ -884,7 +884,7 @@ ROLLBACK <savepoint_name> -- Go back to the savepoint
 **Indexes** help boost the queries by **creating** a **new table** from a desired column which is **often used** for the query but **doesn't change** value too **often**. It needs to be used with a statement with a **WHERE** clause.
 
 - [Performance analysis](#performance-analysis)
-- [CREATE](#create-1)
+- [Create an index](#create-an-index)
 - [DROP](#drop)
 
 ### Performance analysis
@@ -908,7 +908,7 @@ SELECT * FROM users
 WHERE age > 35;
 ```
 
-### CREATE
+### Create an index
 
 When creating a Table :  
 

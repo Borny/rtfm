@@ -158,11 +158,11 @@ This will start the node server and watch the file changes and restart the serve
 
 ---
 
-- [Overview](#overview)
+- [Request overview](#request-overview)
 - [body-parser](#body-parser)
 - [buffer](#buffer)
 
-### Overview
+### Request overview
 
 Client => Request => Server => Response => Client
 
@@ -380,7 +380,7 @@ Methods:
 
 ---
 
-- [Overview](#overview-1)
+- [Templating overview](#templating-overview)
 - [Targeting the root dir on every system](#targeting-the-root-dir-on-every-system)
 
 Adds routing to the app that can be slipped into different files:  
@@ -437,7 +437,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 - handlebars
 - pug
 
-### Overview
+### Templating overview
 
 Templating allows us to use dynamic html. The custom html file templates will be rendered as normal html files
 

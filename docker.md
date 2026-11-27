@@ -53,7 +53,7 @@ CMD ["node", "app.js"] => will run this command
 - [build](#build)
 - [run](#run)
 - [ps](#ps)
-- [images](#images-1)
+- [docker images](#docker-images)
 - [images](#images)
 - [stop](#stop)
 - [start](#start)
@@ -94,7 +94,7 @@ Running processes:
 All processes:  
 `docker ps -a`
 
-### images
+### docker images
 
 List all **Images**
 `docker images`
@@ -176,13 +176,13 @@ From: `docker cp [containerName]:container/path target/path`
 
 ## Volumes
 
-- [About](#about-1)
+- [About volumes](#about-volumes)
 - [Anonymous Volumes](#anonymous-volumes)
 - [Named Volumes](#named-volumes)
 - [Bind Mount Volumes](#bind-mount)
 - [Read Only Volumes](#read-only-volumes)
 
-### About
+### About volumes
 
 Volumes are folders on the host machine mounted (made available/mapped) into Containers
 

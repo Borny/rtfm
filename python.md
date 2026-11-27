@@ -150,7 +150,7 @@ return_name()
 - [append()](#append)
 - [pop()](#pop)
 - [len()](#len)
-- [comprehension](#comprehension)
+- [List comprehension](#list-comprehension)
 - [copy](#copy)
 - [Copy a range](#copy-a-range)
 - [is and ==](#is-and-)
@@ -185,7 +185,7 @@ what_if_avengers = ['Thor','Captain Carter','Blackwidow','Killmonger','Star Lord
 len(what_if_avengers) # => 6
 ```
 
-### comprehension
+### List comprehension
 
 List comprehension makes it possible to create a **List** based on another List:
 
@@ -352,7 +352,7 @@ Key-value pairs structure. Can be changed (mutable). No duplicate key allowed:
 
 `some_dictionary = {'name': 'Hawaii', 'distance': 4000}`
 
-### Comprehension
+### Dictionary comprehension
 
 Will create a **Dictionary** from a **List**
 

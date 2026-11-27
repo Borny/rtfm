@@ -60,10 +60,10 @@ Will display some phrasing content one font-size smaller than its parent.
 
 Will send the values of the inputs present in the form: input, textarea, radio, checkbox, select...
 
-- [form](#form-1)
+- [form tag](#form-tag)
 - [input](#input)
 
-### form
+### form tag
 ```html
 <form method="[url]" action="post | get">
   <label for="email">Email</label>

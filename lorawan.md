@@ -288,7 +288,7 @@ The `Header` contains the length of the frame.
 
 The `Payload` contains the user data.
 
-### The LoRaWAN Frame
+### Frame structure
 
 - `MHDR`: MAC Header
 - `MAC Payload`: MAC Payload

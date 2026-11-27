@@ -40,7 +40,7 @@
 - [history](#history)
 - [navigator](#navigator)
 - [date](#date)
-- [error](#error-1)
+- [error](#error)
 - [RegEx](#regex)
 - [Event Loop](#event-loop)
 - [Promise](#promise)
@@ -166,7 +166,7 @@ Consoles are used to print variables values, messages, function results... in th
 
 - [log](#log)
 - [table](#table)
-- [error](#error)
+- [console.error()](#consoleerror)
 - [warn](#warn)
 - [clear](#clear)
 - [time, timeEnd](#time-timeend)
@@ -185,7 +185,7 @@ Will display the values of an array as a table:
 `const array = [1,2,3,4]`  
 `console.table(array)` => will log the _array_ variable in a table in the console
 
-### error
+### console.error()
 
 Will display an error by being highlighted in red:
 `console.error('error message')` => will log _error message_ in red in the console
@@ -387,7 +387,7 @@ The strict mode `'use strict'` is used to avoid errors in a file. It mainly conc
 
 ## Functions
 
-- [Overview](#overview)
+- [Functions overview](#functions-overview)
 - [Method](#method)
 - [Naming](#naming)
 - [Function expression](#function-expression)
@@ -404,7 +404,7 @@ The strict mode `'use strict'` is used to avoid errors in a file. It mainly conc
 - [Closure](#closure)
 - [Recursion](#recursion)
 
-### Overview
+### Functions overview
 
 The file will be read from top to bottom before being executed, it will then run the desired functions. So a **function** can be declared at the bottom of a file and be called before its declaration (only in the case of a **function declaration**).
 But it is a good practice to declare the function before calling it, it makes the code easier to read.
@@ -951,7 +951,7 @@ text.toLowerCase() = 'some text here'
 - [reduce()](#reduce)
 - [split()](#split)
 - [join()](#join)
-- [Spread operator](#spread-operator)
+- [Spread operator](#spread-operator-with-arrays)
 - [Array destructuring](#array-destructuring)
 - [Object to array](#object-to-array)
 
@@ -1133,7 +1133,7 @@ Will take values from an array and merge them into a string
 `arr.join() // 'firstName, lastName'`
 It will separate the values by a **colon ','** if no other separator is specified
 
-### spread operator
+### Spread operator with arrays
 
 Will make a copy of an array(like the slice() method) or an object.  
 `const array = [1,2,3]`  
@@ -1401,16 +1401,16 @@ module.exports = HashTable;
 - [Add](#add)
 - [Update](#update)
 - [Delete](#delete-1)
-- [Spread Operator](#spread-operator-1)
+- [Spread operator with objects](#spread-operator-with-objects)
 - [Delete](#delete)
-- [Spread Operator](#spread-operator)
+- [Spread Operator](#spread-operator-with-arrays)
 - [Object assign()](#object-assign)
 - [Object destructuring](#object-destructuring)
 - [groupBy()](#groupby)
 - [Checking property existence](#checking-property-existence)
-- [this](#this)
-- [set](#set-2)
-- [get](#get-1)
+- [this in objects](#this-in-objects)
+- [set (setter)](#set-setter)
+- [get (getter)](#get-getter)
 
 ```javascript
 const objectName = {
@@ -1445,7 +1445,7 @@ On existing property:
 Dot notation :`objectName.existingPropertyToDelete = value`
 Brackets notation:`objectName['existingPropertyToDelete'] = value`
 
-### Spread Operator
+### Spread operator with objects
 
 Can be used to make a copy of a object.  
 `const person1 = {name: 'value', age : 34}`
@@ -1504,7 +1504,7 @@ Checking if it exists:
 Checking if it doesn't exist:
 `if(!(keyName in objectName)){}`
 
-### this
+### this in objects
 
 Will represent the object that calls the method in which the **this** keyword is present.  
 Inside a constructor, **this** will refer to the object newly created.
@@ -1518,7 +1518,7 @@ class Component {
 }
 ```
 
-### set
+### set (setter)
 
 Will set a property
 
@@ -1533,7 +1533,7 @@ const object = {
 object.setKey = value;
 ```
 
-### get
+### get (getter)
 
 Will get a property. Can be used as a readonly property if no setter is used.
 
@@ -1553,7 +1553,7 @@ object.setKey; // 'value'
 
 ## Classes
 
-- [Overview](#overview-1)
+- [Classes overview](#classes-overview)
 - [Creating a class](#creating-the-class)
 - [Constructor method](#constructor-method)
 - [Inheritance: Extending Classes](#inheritance-extending-classes)
@@ -1566,7 +1566,7 @@ object.setKey; // 'value'
 - [getOwnPropertyDescriptors()](#getownpropertydescriptors)
 - [defineProperty()](#defineproperty)
 
-### Overview
+### Classes overview
 
 Classes can act as **blueprints** of objects. They make it easier to create similar objects.
 Calling a class is called **Instantiating** a Class : `const variable = new ClassName()`.  
@@ -1680,7 +1680,7 @@ Will set the properties of a property in an object
 - [bubbling](#bubbling)
 - [propagation](#propagation)
 - [triggering event programmatically](#triggering-event-programmatically)
-- [this](#this-1)
+- [this in events](#this-in-events)
 - [drag and drop](#drag-and-drop)
 
 ### events list
@@ -1753,7 +1753,7 @@ Use the built in methods:
 - element.click()
 - element.scroll()
 
-### this
+### this in events
 
 On an arrow function, **this** will refer to the window element
 On a function declaration, **this** will refer to the element that has the listener
@@ -1830,7 +1830,7 @@ The Event Loop will run and check to see if the call stack is empty and will the
 
 ## Promise
 
-- [Overview](#overview-2)
+- [Promise overview](#promise-overview)
 - [Resolving - then()](#resolving---then)
 - [Error handling - catch()](#error-handling---catch)
 - [finally()](#finally)
@@ -1838,7 +1838,7 @@ The Event Loop will run and check to see if the call stack is empty and will the
 - [Promise.All()](#promiseall)
 - [Promise.allSettled()](#promiseallsettled)
 
-### Overview
+### Promise overview
 
 Promises are objects which "wrap" (asynchronous) code to make working with it easier.
 Declaring a new promise:
@@ -2000,17 +2000,17 @@ Creating a XMLHttpRequest object:
 `xhr.open('Http method','endPoint','data')` // will accept some arguments to configure the request.  
 Http methods:
 
-- [GET](#get-2)
-- [POST](#post)
+- [GET](#xhr-get)
+- [POST](#xhr-post)
 - [DELETE](#delete-1)
 - PATCH
 - PUT
 
-### Get
+### XHR GET
 
 `xhr.send('GET','url')`
 
-### Post
+### XHR POST
 
 `xhr.send('POST','url','dataToSend')`
 
@@ -2018,7 +2018,7 @@ Http methods:
 
 The **fetch API** is a built in API in the browser as opposed to AXIO which can be used through a CDN.
 
-#### GET
+#### fetch GET
 
 ```javascript
 fetch('URL')
@@ -2034,7 +2034,7 @@ fetch('URL')
 
 ```
 
-#### POST
+#### fetch POST
 
 Sending JSON data:
 

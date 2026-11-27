@@ -141,7 +141,7 @@ Binding the properties to the HTML template
 - [v-bind](#v-bind)
 - [v-link](#v-link)
 - [v-html](#v-html)
-- [ref](#ref)
+- [ref (template refs)](#ref-template-refs)
 
 ```javascript
 data() {
@@ -172,7 +172,7 @@ or use the **shorthand** version:
 `<p v-html="htmlProperty"></p>`
 This should be used with caution as it can lead to security issues like XSS attacks
 
-### ref
+### ref (template refs)
 
 **ref** can be used to retrieve values just like **v-bind**.
 
@@ -721,16 +721,16 @@ The standard way of using Vuejs is called the **Options API**.
 The **Composition API** replaces the **Options API** and makes it easier to manage the data in a component.
 
 - [setup](#setup)
-- [ref](#ref-1)
+- [ref()](#ref)
 - [computed](#computed)
 - [watch](#watch)
-- [life cycles](#life-cycles-1)
+- [Composition API life cycles](#composition-api-life-cycles)
 
 ### setup()
 
 The **setup(**) method replaces the "options" **data(), methods, computed, watch**:
 
-### ref
+### ref()
 
 Use the **ref** method to make some properties reactive.
 
@@ -835,7 +835,7 @@ Use the **watch** method to watch the properties changes.
 </script>
 ```
 
-### life cycles
+### Composition API life cycles
 
 Vue provides functions for the different life cycles:
 
@@ -1265,7 +1265,7 @@ Child component:
 
 ## Routing
 
-- [Install](#install)
+- [Install Vue Router](#install-vue-router)
 - [Creating the routes](#creating-the-routes)
 - [Loading the views](#loading-the-views)
 - [Navigating (template)](#navigating-template)
@@ -1282,7 +1282,7 @@ Child component:
 - [Scroll Behavior](#scroll-behavior)
 - [Navigation Guards](#navigation-guards)
 
-### Install
+### Install Vue Router
 
 Install a routing package such as **vue-router**:
 `npm i --save vue-router@next`
@@ -1901,7 +1901,7 @@ _!IMPORTANT => the route components must have only **one** root element_.
 
 **Vuex** helps managing the state/data of the application by outsourcing said state/data and making them available application wide.
 
-- [Install](#install-1)
+- [Install Vuex](#install-vuex)
 - [Create a store](#create-a-store)
 - [$store](#store)
 - [Mutations](#mutations)
@@ -1912,7 +1912,7 @@ _!IMPORTANT => the route components must have only **one** root element_.
 - [Modules](#modules)
 - [Namespacing Modules](#namespacing-modules)
 
-### Install
+### Install Vuex
 
 Install via npm:
 `npm i --save vuex@next`
