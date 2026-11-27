@@ -18,6 +18,7 @@
 - [HTML](html.md)
 - [Ionic](ionic.md)
 - [Javascript](javascript.md)
+- [Javascript Testing](javascript-testing.md)
 - [Linux](linux.md)
 - [LoRaWAN](lorawan.md)
 - [MongoDB](mongodb.md)

@@ -95,7 +95,7 @@ const emailRegex = /\S+@\S+\.\S+/;
 
 ```javascript
 // Only works on font-end javascript
-localStorage.getItem('user');
+localStorage.getItem("user");
 ```
 
 - Todo Notes:
@@ -128,10 +128,10 @@ Avoid **Output Parameters** : functions that will modified the value passed as a
 
 ```javascript
 function createId(user) {
-  user.id = 'u1';
+  user.id = "u1";
 }
 
-const user = { name: 'Tony' };
+const user = { name: "Tony" };
 createId(user); // The createId function will modifiy the user object in an unexpected way
 
 // Calling the function 'addId' makes more sense but still should be avoided
@@ -144,8 +144,8 @@ Functions should be small and do one thing. Outsource code that do other things 
 ```javascript
 // AVOID :
 function createUser(email, password) {
-  if (!email || !email.includes('@') || !password || !pasword.trim() === '') {
-    console.log('Invalid input');
+  if (!email || !email.includes("@") || !password || !pasword.trim() === "") {
+    console.log("Invalid input");
     return;
   }
 
@@ -157,14 +157,14 @@ function createUser(email, password) {
 // DO :
 function createUser(email, password) {
   if (!inputIsValid(email, password)) {
-    console.log('Invalid input');
+    console.log("Invalid input");
     return;
   }
   saveUser(email, password);
 }
 
 function validateInput(email, password) {
-  return !email || !email.includes('@') || !password || !pasword.trim() === '';
+  return !email || !email.includes("@") || !password || !pasword.trim() === "";
 }
 
 function saveUser(email, password) {
@@ -202,13 +202,16 @@ function createId(userName) {
 The **naming matters** as it should **imply** a side effect
 
 ---
+
 ## Control Structures & Errors
+
 ---
 
 - General rules
 - Guards and fast fail
 
 ### General rules
+
 - Avoid deep nesting
 - Prefer positive checks
 - Using factory functions and polymorphism
@@ -219,21 +222,21 @@ The **naming matters** as it should **imply** a side effect
 Use a **guard** and fail fast to save unnecessary nesting.  
 A **guard** will invert an if check and simply return if the condition is met:
 
-```javascript 
+```javascript
 // DON'T
-function logUser(email, password){
-  if(email.includes('@')){
+function logUser(email, password) {
+  if (email.includes("@")) {
     // do stuff
   }
 }
 
 // DO
-function logUser(email, password){
-  if(!email.includes('@')){ // this will fail fast if the condition isn't met
+function logUser(email, password) {
+  if (!email.includes("@")) {
+    // this will fail fast if the condition isn't met
     return;
   }
 
   // do stuff
 }
 ```
-

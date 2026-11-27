@@ -881,8 +881,8 @@ This will insert a script inside the head tag
 ---
 
 - [trim](#trim)
-- [toUppercase](#touppercase)
-- [toLowercase](#tolowercase)
+- [toUpperCase](#toUpperCase)
+- [toLowerCase](#toLowerCase)
 
 ### trim()
 
@@ -893,22 +893,22 @@ const text = ' some text here     ';
 text.trim() = 'some text here'
 ```
 
-## toUppercase
+## toUpperCase
 
 Will transform a word by turning all the letters to uppercase:
 
 ```javascript
 const text = 'some text here';
-text.toUppercase() = 'SOME TEXT HERE'
+text.toUpperCase() = 'SOME TEXT HERE'
 ```
 
-## toLowercase
+## toLowerCase
 
 Will transform a word by turning all the letters to lowercase:
 
 ```javascript
 const text = 'SOME TEXT HERE';
-text.toLowercase() = 'some text here'
+text.toLowerCase() = 'some text here'
 ```
 
 ## Arrays
@@ -1024,7 +1024,7 @@ const array2 = array1.concat([5, 6, 7, 8]);
 ```
 
 ### indexOf()
-
+ 
 Will look for a certain element in an array.  
 Will return the index of the element if it exists, otherwise will return **-1** if it doesn't find anything.  
 `const indexOfElementToFind = array.indexOf(element)`  
@@ -1386,15 +1386,15 @@ module.exports = HashTable;
 
 ## Objects
 
-- Add
-- Update
-- Delete
-- Spread Operator
-- Object assign()
-- Object destructuring
+- [Add](#add)
+- [Update](#update)
+- [Delete](#delete)
+- [Spread Operator](#spread-operator)
+- [Object assign()](#object-assign)
+- [Object destructuring](#object-destructuring)
 - [groupBy()](#groupby)
-- Checking property existence
-- this
+- [Checking property existence](#checking-property-existence)
+- [this](#this)
 
 ```javascript
 const objectName = {
@@ -1941,7 +1941,7 @@ async functionRetuningThePromise = () =>{
 - xhr.responseType()
 
 **Javascript Object Notation**
-Double quotes only around the keys.
+Double quotes only around the keys and text types.
 
 ```JSON
 {
