@@ -132,7 +132,7 @@ function createId(user) {
 }
 
 const user = { name: "Tony" };
-createId(user); // The createId function will modifiy the user object in an unexpected way
+createId(user); // The createId function will modify the user object in an unexpected way
 
 // Calling the function 'addId' makes more sense but still should be avoided
 ```
@@ -144,7 +144,7 @@ Functions should be small and do one thing. Outsource code that do other things 
 ```javascript
 // AVOID :
 function createUser(email, password) {
-  if (!email || !email.includes("@") || !password || !pasword.trim() === "") {
+  if (!email || !email.includes("@") || !password || !password.trim() === "") {
     console.log("Invalid input");
     return;
   }
@@ -164,7 +164,7 @@ function createUser(email, password) {
 }
 
 function validateInput(email, password) {
-  return !email || !email.includes("@") || !password || !pasword.trim() === "";
+  return !email || !email.includes("@") || !password || !password.trim() === "";
 }
 
 function saveUser(email, password) {

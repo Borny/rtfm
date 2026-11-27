@@ -152,7 +152,7 @@ Install the default packages.
 - CHAR(x) : stores text up to x characters. Shorter text will be space padded: `char(5): 'hi' => '   hi'`
 - VARCHAR(x) _(most often used)_ : stores text up to x characters. Shorter strings will not be changed
 - TEXT, LONGTEXT : text of any size can be stored. No need to specify the max size first.
-- ENUM : only values of a predifined set are accepted  
+- ENUM : only values of a predefined set are accepted  
 
 ### numeric
 
@@ -211,7 +211,7 @@ CREATE TABLE users (
   first_name VARCHAR(200), 
   title VARCHAR(200),
   age INT, 
-  status ENUM('tourist','pro','enthusiaste'),
+  status ENUM('tourist','pro','enthusiast'),
   ...
 )
 ```
@@ -293,7 +293,7 @@ ALTER TABLE users
 MODIFY COLUMN first_name TEXT; -- MySQL syntax
 ```
 
-**Droping** a column named _first\_name_  
+**Dropping** a column named _first\_name_  
 
 ```sql
 ALTER TABLE users
@@ -345,7 +345,7 @@ CREATE TABLE trips (
 )
 ```
 
-A **surrogate key** is a column that is created specically for having a **PRIMARY KEY** like the **id** column.  
+A **surrogate key** is a column that is created specifically for having a **PRIMARY KEY** like the **id** column.  
 Using a **composite** PRIMARY KEY consist of using one of the **Real** keys such as an _email address_ which should be unique.  
 It is also possible to use a **combination** of **multiple columns** as the PRIMARY KEY.
 
@@ -380,7 +380,7 @@ INSERT INTO <table-name> (<column_one>, <column_two>,...) VALUES (
 );
 ```
 
-Exemple:  
+Example:  
 
 ```sql
 INSERT INTO heroes (first_name, title,status, age) 
@@ -449,7 +449,7 @@ AND timestamp BETWEEN 23454334 AND 45647584
 
 ```sql
 SELECT * FROM sales
-ORDER BY volume DESC -- will sort the volume starting from thre biggest
+ORDER BY volume DESC -- will sort the volume starting from the biggest
 LIMIT 10 -- will only return the first 10 results
 OFFSET 2 -- will start after at the third result
 ```
@@ -577,7 +577,7 @@ SELECT * FROM users WHERE AGE > 56 -- will result of the two queries combined.
 
 ## Foreign Key
 
-Add a **Foreign Key** constraint to ensure data entegrity:  
+Add a **Foreign Key** constraint to ensure data integrity:  
 Keywords:  
 
 - REFERENCES => defines the related Table + Column
@@ -857,7 +857,7 @@ VALUES ('Spike', 29);
 
 COMMIT -- Save the result if everything worked fine
 -- OR
-ROLLBACK -- Cancel the transaction if an error occured
+ROLLBACK -- Cancel the transaction if an error occurred
 ```
 
 **!IMPORTANT :** starting a new transaction without terminating the previous one will **Commit** that previous one.

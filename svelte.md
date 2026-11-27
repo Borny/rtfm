@@ -7,7 +7,7 @@
   - [Events](#events)
   - [Reactive variables](#reactive-variables)
   - [Binding](#binding)
-  - [Condtitionals](#condtitionals)
+  - [Conditionals](#conditionals)
   - [Loops](#loops)
   - [Multiple components](#multiple-components)
   - [Outputting HTML](#outputting-html)
@@ -90,7 +90,7 @@ A **Svelte** component is a `.svelte` file that contains HTML, CSS, and JavaScri
 <p>Hello {name}!</p>
 ```
 
-## Condtitionals
+## Conditionals
 
 ```html
 <script>

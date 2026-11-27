@@ -36,7 +36,6 @@
 - [RXJS](rxjs.md)
 - [SQL](sql.md)
 - [SSH](ssh.md)
-- [Stripe](stripe.md)
 - [Svelte](svelte.md)
 - [SVG](svg.md)
 - [TypeScript](typescript.md)

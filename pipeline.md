@@ -4,5 +4,5 @@
 
 ## About
 
-A **pipeline** is the proccess of authomatization.
+A **pipeline** is the process of automation.
 

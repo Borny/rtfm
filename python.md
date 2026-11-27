@@ -40,7 +40,7 @@ Underscore can be used and will be removed to store the value:
 
 #### // operator
 
-The // operator will get rid of the decimal part when deviding a number:
+The // operator will get rid of the decimal part when dividing a number:
 
 ```python
 number = 7 / 2 => will output 3.5
@@ -54,7 +54,7 @@ number = 7 // 2 => will output 3
   `ìnt(2.7) => 2`
   `ìnt(True) => 1`
   `ìnt(False) => 0`
-  `ìnt('Whats up ?') => error`
+  `int('What\'s up ?') => error`
 
 #### float()
 
@@ -467,7 +467,7 @@ elif age < 20:
 else:
   return 'The age is between 20 and 40'
 
-power = 'Super strenght'
+power = 'Super strength'
 print('S' not in power) # will print False
 ```
 
@@ -538,7 +538,7 @@ with open('text.tx', mode='w')as f: # the 'with' will open the file in 'write' m
     f.write('Testing....') # Some string will be written
     # the 'with' method will close the file for us
 user_input = input('whatever you want...') # the user will be prompted to enter a value
-print('done...') # this will not be printed as long as the user doesnt enter a value
+print('done...') # this will not be printed as long as the user doesn't enter a value
 ```
 
 ## Errors
@@ -568,7 +568,7 @@ Using Classes groups all the variables and methods to a given feature and hence 
 
 ```python
 class Avenger: # declare the Class
-  name = 'Avenger' # this is a Class attribute, it will be shared accross all instances
+  name = 'Avenger' # this is a Class attribute, it will be shared across all instances
 
 avenger_01 = Avenger() # declaring an instance of the Class
 print(avenger_01.name) # will print 'Avenger'
@@ -605,7 +605,7 @@ print(avenger_01.__name) # will result in an error
 
 ### Inheritance
 
-Create a Class based on anthoer Class:
+Create a Class based on another Class:
 
 ```python
 # Base Class
@@ -621,7 +621,7 @@ from vehicle import Vehicle # import the Vehicle Class from the vehicle.py file 
 
 class Bus(Vehicle): # declare the Class with the base Class as parameter
     def __init__(self, starting_top_speed=100):
-        super().__init__(starting_top_speed=starting_top_speed) # the 'super' method gives us access to the base Class contructor
+        super().__init__(starting_top_speed=starting_top_speed) # the 'super' method gives us access to the base Class constructor
 
     def honk(self):
       print('The bus is honking!!')

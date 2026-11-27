@@ -40,7 +40,7 @@
 
 **AWS** is a **Cloud Computing Services Provider**.  
 
-It uses **acronymes** of **3 letters** to label its services.  
+It uses **acronyms** of **3 letters** to label its services.  
 e.g.: EC2 - Virtual Server inside Physical Server  
 
 Zone - sous zone (subnet)
@@ -122,7 +122,7 @@ Access the **Billing Dashboard** to get details about the different costs and ex
 
 ### Budgets
 
-Access **Bugets** from the **Pricing** console to manage the expenses.  
+Access **Budgets** from the **Pricing** console to manage the expenses.  
 It's also possible to set up a threshold and get an alert email when that threshold is almost reached.
 
 ---
@@ -174,7 +174,7 @@ By default, a newly created user doesn't have any rights.
 - [ECS/EKS](#ecseks)
 - [ECR](#ecr)
 - [Fargate](#fargate)
-- [Lamba](#lambda)
+- [Lambda](#lambda)
 - [AMIs](#amis)
 
 ### EC2
@@ -227,7 +227,7 @@ Choose a supported event source (e.g. a file was uploaded to S3).
 
 #### Configuration
 
-Configure how long the code should last, what file system to use, what are the roles attached and wheter a VPC is connected (if the lambda function needs to communicate with another AWS service)
+Configure how long the code should last, what file system to use, what are the roles attached and whether a VPC is connected (if the lambda function needs to communicate with another AWS service)
 
 ### AMIs
 
@@ -250,7 +250,7 @@ The **security group** is a firewall attached to an EC2 instance, controlling ne
 
 **Virtual Private Clouds** contain **subnets** who in turn contain services like EC2.  
 An EC2 instance is always part of a VPC.  
-**VPCs** help in managing netork traffic between certain AWS services and the internet.
+**VPCs** help in managing network traffic between certain AWS services and the internet.
 
 ### Subnets
 
@@ -266,13 +266,13 @@ CIDR blocks describe IP address ranges, typically used for defining available pr
 An IP address is a 32-bit number:  
 `172.31.0.0` => here each number is made of 8-bit (4x8-bit).  
 `172.31.0.0/16` => the number **16** means that 16 bits are fixed. Which means that the range of that IP address is **171.31.0.0 <> 171.31.255.255**. Giving us **65.536 available addresses**.  
-That notation is usefull for computers or EC2 instances to be able to communicate with each other inside a private network.  
+That notation is useful for computers or EC2 instances to be able to communicate with each other inside a private network.  
 => IP addresses starting with _172_ are usually Private addresses.  
 **Public addresses are rare**. They are not enough available IP addresses for all the devices in the world. But not all devices need a public access.  
 
 ### Elastic IPs
 
-**Elastic IPs** are static / fixed public IP addresses which you can request from AWS & assign to EC2 isntances. Usused Elastics Ips will be charged as IPs are rare.
+**Elastic IPs** are static / fixed public IP addresses which you can request from AWS & assign to EC2 instances. Unused Elastic IPs will be charged as IPs are rare.
 
 ### NACLs
 
@@ -280,7 +280,7 @@ That notation is usefull for computers or EC2 instances to be able to communicat
 
 ### VPCs peering and transit gateways
 
-**VPC peering** helps with connecting muliple VPCs.
+**VPC peering** helps with connecting multiple VPCs.
 
 ---
 
@@ -291,12 +291,12 @@ That notation is usefull for computers or EC2 instances to be able to communicat
 
 ### Auto Scaling
 
-**Scaling** refers to adjusting the amount of availbale IT resources (e.g. to keep up with increasing traffic).  
-**Auto Scaling** automatically adds or removes EC2 insctances based on confitions / metrics previously defined by the user.  
+**Scaling** refers to adjusting the amount of available IT resources (e.g. to keep up with increasing traffic).  
+**Auto Scaling** automatically adds or removes EC2 instances based on conditions / metrics previously defined by the user.  
 
 ### ELB
 
-**Elastic Load Balancer** is a service that distributes loads evenly accross available instances:  
+**Elastic Load Balancer** is a service that distributes loads evenly across available instances:  
 
 - **Application Load Balancer**: used for most HTTP apps and limited to HTTP(s) traffic.
 - **Network Load Balancer**: use for non-HTTP services
@@ -315,7 +315,7 @@ That notation is usefull for computers or EC2 instances to be able to communicat
 
 **Elastic File System** provides a scalable file system that can be used by many AWS services.  
 It will scale automatically.  
-Usefull for files that need to be accessed by many EC2 instances or services.
+Useful for files that need to be accessed by many EC2 instances or services.
 
 ### FSx
 
@@ -333,7 +333,7 @@ The Public Access must explicitly be enabled by disabling **"Block Public"** and
 
 **Glacier storage classes** are used for long-term data archiving.
 
-**Lifecycle policies** help deal with canging file access patterns.
+**Lifecycle policies** help deal with changing file access patterns.
 
 S3 can **host static websites**.  
 
@@ -355,12 +355,12 @@ Public ???
 
 ### Self-hosted Databases
 
-When choosing this option the user has to install and operate the database softwares manually. It has full control but also full responsability: keep software patched, manage back-ups, etc...
+When choosing this option the user has to install and operate the database software manually. It has full control but also full responsibility: keep software patched, manage back-ups, etc...
 
 ### Managed Databases
 
-In a **managed database**, AWS manages the setup and database operations. The user has less control but also less responsability.  
-They are basically softwares running on top of EC2 instances that are hidden from the user.
+In a **managed database**, AWS manages the setup and database operations. The user has less control but also less responsibility.  
+They are basically software running on top of EC2 instances that are hidden from the user.
 
 ### RDS
 
@@ -456,14 +456,14 @@ Useful for balancing multi-region traffic.
 
 ### S3 Transfer Acceleration
 
-Improves data transfer speed via AWS edge network. Less network variability, more banwidth utilization.
+Improves data transfer speed via AWS edge network. Less network variability, more bandwidth utilization.
 
 ### ACM
 
 **Amazon Certificate Manager** is used to request **SSL Certificates**. They are issued by AWS and are free to use for AWS services.  
 A custom certificate can also be imported.  
 The SSL certificate can then be used with a variety of AWS services (ALB, NLB, CloudFront...).  
-It handles SSL encryption on the requests and therefore encryts network traffic.
+It handles SSL encryption on the requests and therefore encrypts network traffic.
 
 ---
 
@@ -492,7 +492,7 @@ It allows **Social Sign In** by creating federated identity pools and adding Goo
 ## Amplify
 
 **Amplify** is an **Application Development Platform and Framework** that is focused on the product and front-end developers.  
-It creates insfractructure on the user's behalf(other services). It also integrates with client-side code via SDK.  
+It creates infrastructure on the user's behalf(other services). It also integrates with client-side code via SDK.  
 The user can **build a Backend** or **Host an Application** by letting Amplify managing services and app data and using **Amplify Studio** to configure the backend and manage data.
 
 ---
@@ -546,7 +546,7 @@ It is a **synchronous** process.
 
 ## SES
 
-**Simple Email Service** is used to send transcational or batch emails to users.  
+**Simple Email Service** is used to send transactional or batch emails to users.  
 It is **NOT** used for intra-service communication.
 
 ---
@@ -559,9 +559,9 @@ It is **NOT** used for intra-service communication.
 
 ## CloudWatch
 
-**Managed Monitoring Service** that creates application logs by **collecing data**, analyses them and then acts accordingly(e.g. creating alerts). CloudWatch is where all the logs appear.
+**Managed Monitoring Service** that creates application logs by **collecting data**, analyses them and then acts accordingly(e.g. creating alerts). CloudWatch is where all the logs appear.
 
-**Metrics** can be set up to trigger **Alarts**. Metrics can be the number of bytes stored in a bucket per day. It the number of bytes reach a certain quantity then an alert can be triggered and an email can be sent thanks to SNS.
+**Metrics** can be set up to trigger **Alarms**. Metrics can be the number of bytes stored in a bucket per day. It the number of bytes reach a certain quantity then an alert can be triggered and an email can be sent thanks to SNS.
 
 ### Dashboards
 

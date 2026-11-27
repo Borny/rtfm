@@ -34,7 +34,7 @@ tristandeloris@gmail.com :
 
 ---
 
-'Umongous': stores lots of data.
+'Humongous': stores lots of data.
 
 Database that stores data as **Documents** in **Collections** (as opposed to **Records** in **Tables** with SQL).  
 **Database** => **Collections** => **Documents**  
@@ -276,7 +276,7 @@ app.get('[url]', (req, res, next) => {
       });
     } else {
       res.status(404).json({
-        message: 'an error occured',
+        message: 'an error occurred',
       });
     }
   });
@@ -289,7 +289,7 @@ Add the name of the schema and the delete() method:
 
 ```javascript
 app.delete('[url/:paramName]'(req,res,next) => {
-  [ScemaName].deleteOne({
+  [SchemaName].deleteOne({
     [propertyName]: req.body.[paramName] // usually the id. e.g: _id: req.params.id
   })
   .then((result) => {
@@ -349,7 +349,7 @@ router.get('[url]', (req, res, next) => {
     })
     .then(count => {
       res.status(200).json({
-        message: 'documents fetched succesfully!',
+        message: 'documents fetched successfully!',
         documents: documents,
         numberOfDocuments: count
       })
@@ -435,7 +435,7 @@ Comparing the entered password
 
 ```javascript
 bcryptjs
-  .compare(password, user.password) // will compare the entered password and the password stored in the batabase
+  .compare(password, user.password) // will compare the entered password and the password stored in the database
   .then((doMatch) => {
     if (doMatch) {
       req.session.isLoggedIn = true;

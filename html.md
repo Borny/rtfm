@@ -15,7 +15,7 @@
 
 ### acronym
 
-Will show a box with informations when hovering over the text that has the **acronyme** tag:  
+Will show a box with information when hovering over the text that has the **acronym** tag:  
 `<p>The microblogging site <acronym title="Founded in 2006"> Twitter</acronym> has recently struggled with downtimes.</p>`
 
 ### ins/del

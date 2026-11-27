@@ -35,7 +35,7 @@ Allows addition to the HomeScreen (manifest.json / manifest.webmanifest)
   "related_applications": [
     // if the app exists as a native app, the browser will ask to open it with it
     {
-      "plateform": "play | ios",
+      "platform": "play | ios",
       "url": "https://paly.google.com/store/apps/details?id=com.example.app1",
       "id": "com.example.app1"
     }
@@ -89,7 +89,7 @@ Allows addition to the HomeScreen (manifest.json / manifest.webmanifest)
 
 Javascript file.  
 **Background processes** attached to entire applications.  
-Runs on its own thread, so parallele from the other JS files.  
+Runs on its own thread, so parallel from the other JS files.  
 They run in the background.  
 They listen and react to all events.
 
@@ -190,7 +190,7 @@ if ('serviceWorker' in navigator) {
 
 ---
 
-Different caches are availables:
+Different caches are available:
 
 - Server (won't work offline)
 - Browser (can't be managed by the developer)
@@ -212,10 +212,10 @@ It should only be used to store HTML, CSS, JS and image files (no JSON files, us
 
 ### cache API
 
-`cache.add(<FILE_NAME>)` : will cache one ressource only (string). It will execute/make the request to the server and directly cache it. Good for pre-caching.  
+`cache.add(<FILE_NAME>)` : will cache one resource only (string). It will execute/make the request to the server and directly cache it. Good for pre-caching.  
 `cache.addAll([<FILE_NAME>,<SECOND_FILE_NAME>])` : same as _cache.add()_ but with an array of URLs.  
 `cache.put()` : Will not make a request but will cache whatever we tell it to. Helpful when sending the request manually in the service worker file.  
-`cache.match()` : will check if a ressource is cached  
+`cache.match()` : will check if a resource is cached  
 `cache.delete(<REQUEST_KEY>)` : will delete a request (key)  
 `cache.keys(<REQUEST_KEY>)` : will check for a given key
 
@@ -422,7 +422,7 @@ self.addEventListener('fetch', (event) => {
 
 #### Cache then Network
 
-Choose which ressource we want to load and how.
+Choose which resource we want to load and how.
 
 ```javascript
 self.addEventListener('fetch', (event) => {
@@ -690,7 +690,7 @@ function displayNotificationEnabled() {
     }
 }
 
-function configurePushSubcription() {
+function configurePushSubscription() {
     if (!('serviceWorker' in navigator)) {
         console.log('no sw')
         return
@@ -706,7 +706,7 @@ function configurePushSubcription() {
             console.log('sub', sub)
             if (sub === null) {
                 // set new subscription
-                const vapidPublicKey = 'BKQAn_jLHEFQxqLXFttR5diwKyYhZqJ_PjhQhEMlD13jVipfj-pUdnw3rSGioSaDLt4RyP23ShJ6NwoUZy_Ovl0'
+                const vapidPublicKey = '<VAPID_PUBLIC_KEY>'
                 const convertedVapidPublicKey = urlBase64ToUint8Array(vapidPublicKey)
 
                 console.log('vapid key')
@@ -743,7 +743,7 @@ function askNotificationPermission() {
     Notification.requestPermission(response => {
         if (response === 'granted') {
             console.log(response)
-            configurePushSubcription()
+            configurePushSubscription()
         }
     })
 }
@@ -893,7 +893,7 @@ const webpush = require('web-push')
 ...
 try {
         const feedData = await FeedData.save()
-        webpush.setVapidDetails('mailto:tristandeloris@gmail.com', 'BKQAn_jLHEFQxqLXFttR5diwKyYhZqJ_PjhQhEMlD13jVipfj-pUdnw3rSGioSaDLt4RyP23ShJ6NwoUZy_Ovl0', 'y1mBM9eAAWEzkZQ5hj0gNTCUD87Qf04mSEpG-goCTJU')
+        webpush.setVapidDetails('mailto:<YOUR_EMAIL>', '<VAPID_PUBLIC_KEY>', '<VAPID_PRIVATE_KEY>')
         const subscriptions = await Subscription.find()
         console.log('subscription on post', subscriptions)
         subscriptions.forEach(sub => {

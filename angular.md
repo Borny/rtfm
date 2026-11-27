@@ -42,7 +42,7 @@ _ViewEncapsulation_ : définie la façon dont un component sera créé.
 
 ## Types
 
-Types are needed in Angular as it uses Typescript. They make developping easier by highlighting errors.
+Types are needed in Angular as it uses Typescript. They make developing easier by highlighting errors.
 Types:
 
 - string
@@ -121,7 +121,7 @@ i.e: `this.elementRef.nativeElement`
 Better than ElementRef alone as it can be used when no DOM is present: ServiceWorkers, etc...
 Declared in the constructor and imported form @angular/core
 Template : `this.renderer.[method]([elementTarget],...)`
-i.e :`this.renderer.setStyle(this.elRef.nativeElemnt)`
+i.e :`this.renderer.setStyle(this.elRef.nativeElement)`
 
 ---
 

@@ -179,7 +179,7 @@ The `background` property is a shorthand property that can be used to set the fo
 Example:
 ```css
 .example {
-  /* dont use shorthand in the example */
+  /* don't use shorthand in the example */
   background-color: red;
   background-image: url('example.jpg');
   background-repeat: no-repeat;

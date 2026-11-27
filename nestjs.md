@@ -43,7 +43,7 @@ npm i -g @nestjs/cli
 ### Generate files
 
 - Module : `nest generate | g module moduleName` // will create a module file. Will also create a module folder if none exists  
-- Controller : `nest generate | g controller folerName/controllerName --flat` // will create a controller file inside the desired folder. If no folder is provided then a new folder will be created. The **--flat** flag will prevent the creation of an extra _controller_ folder.
+- Controller : `nest generate | g controller folderName/controllerName --flat` // will create a controller file inside the desired folder. If no folder is provided then a new folder will be created. The **--flat** flag will prevent the creation of an extra _controller_ folder.
 - Service : `nest generate | g service service name`
 
 ## Main file
@@ -151,7 +151,7 @@ export class AppModule{}
 
 ## Repositories
 
-The **Repositoty** file will be the one interacting with the **database**.
+The **Repository** file will be the one interacting with the **database**.
 
 ### TypeORM
 
@@ -204,7 +204,7 @@ import { AppModule } from './app.module';
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);
   app.useGlobalPipes(new  ValidationPipe({
-    whiteList: true // this property will strip down all keys that are not in the DTO file aswell as all property that is not decorated
+    whiteList: true // this property will strip down all keys that are not in the DTO file as well as all property that is not decorated
   }))
   await app.listen(3000);
 }
@@ -429,7 +429,7 @@ it('Here is the description of what the test is testing', async () => {
 
 ## e2e Testing
 
-**End-to-end** or **e2e** or **integration testing** tests a flow from one end of the aplication to the other, like a signup route.
+**End-to-end** or **e2e** or **integration testing** tests a flow from one end of the application to the other, like a signup route.
 
 Adding the following line to the beforeEach/beforeAll methods will allow the validation pipes to work when making request from the e2e file:
 

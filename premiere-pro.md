@@ -32,7 +32,7 @@ The **Program Monitor** is used to play the sequence created.
 
 ## Timeline Panel
 
-The **Timeline Panel** is where sequences are built by editing clips, apllying special effects, changing the soundtrack etc...
+The **Timeline Panel** is where sequences are built by editing clips, applying special effects, changing the soundtrack etc...
 
 The horizontal blocks are called **tracks**.  
 Videos can be played at the same time but the video placed on the upper video track will hide the videos below.  

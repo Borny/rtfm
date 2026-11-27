@@ -131,7 +131,7 @@ throw { message: "message to print" };
 try {
   // code to test (e.g: http request)
 } catch (error) {
-  // fallback if the previous code doesnt work
+  // fallback if the previous code doesn't work
 } finally {
   // code that should run no matter what (rarely used)
 }
@@ -142,7 +142,7 @@ try {
   }
   // code to test (e.g: http request)
 } catch (error) {
-  // fallback if the previous code doesnt work
+  // fallback if the previous code doesn't work
 } finally {
   // code that should run no matter what (rarely used)
 }
@@ -183,7 +183,7 @@ Will display an error by being highlighted in red:
 ### warn
 
 Will display a warning by being highlighted in yellow:
-`console.warn('warning message')` => will log _warining message_ in yellow in the console
+`console.warn('warning message')` => will log _warning message_ in yellow in the console
 
 ### clear
 
@@ -224,7 +224,7 @@ console.warn("warning");
 console.error("error");
 console.log("I belong to a group");
 console.groupEnd("group1");
-console.log("I dont belong to any group");
+console.log("I don't belong to any group");
 ```
 
 ### Styling the logs
@@ -271,7 +271,7 @@ variable1 /= variable2;
 
 `variable1 + 1` and `variable2 - 1`  
 **are equivalent to**  
-`variable1++` and `varible2--`
+`variable1++` and `variable2--`
 
 == will check the value  
 === will check the value **and** the type
@@ -330,8 +330,8 @@ toArray(1, 2, 3, 4); // output [1,2,3,4]
 
 ### || Operator
 
-**||** will check if at least one the values are truthy. It will return the first truthy value or the last one if they are all falthy:  
-`console.log(undefined || false || On)` // On as all the values are falthy  
+**||** will check if at least one the values are truthy. It will return the first truthy value or the last one if they are all falsy:  
+`console.log(undefined || false || On)` // On as all the values are falsy  
 `console.log(NaN || 66 || '')` // 66 as it is the first truthy value
 
 ## Decimal Base Exponents
@@ -402,7 +402,7 @@ The function body (inside the curly braces) takes **expressions**
 alert(result);  
 No need for ';' after a **statement** or **function**
 
-Adding parenthese right after the function name will result in the function being executed right away, when the function is read.
+Adding parentheses right after the function name will result in the function being executed right away, when the function is read.
 
 ### Method
 
@@ -487,7 +487,7 @@ functionName(1, 2, 3, 4, 5);
 
 ### Callback functions
 
-A **callback** is a function that is used as an argument by another function. It is not directly called by the developper, it is a _to be called function_. e.g: `btn.addEventListener('click', callBackFunction)`  
+A **callback** is a function that is used as an argument by another function. It is not directly called by the developer, it is a _to be called function_. e.g: `btn.addEventListener('click', callBackFunction)`  
 => **callBackFunction = parameter of a function**
 
 ### Return keyword
@@ -814,7 +814,7 @@ Will create a copy of an element. Needs to be inserted into the document using *
 
 ### position
 
-Indicates the positon relative to the **document** (not the window) from :
+Indicates the position relative to the **document** (not the window) from :
 
 - top: `element.offsetTop`
 - bottom: `element.offsetBottom`
@@ -836,7 +836,7 @@ Indicates the positon relative to the **document** (not the window) from :
 
 **scrollTo(valueX, valueY)** Scroll to a desired value (x or y):  
 `element.scrollTo(0, 50)` // will scroll vertically to 50px from the top of the element  
-`element.scrollTo(50, 0)` // will scroll horizonrally to 50px from the left of the element
+`element.scrollTo(50, 0)` // will scroll horizontally to 50px from the left of the element
 
 **scrollBy(valueX, valueY)** Scroll by a desired value relatively to the element's position
 
@@ -1034,7 +1034,7 @@ If specifying an index, it will start looking from that index
 
 ### lastIndexOf()
 
-Will look for the last occurence of a certain element in an array.  
+Will look for the last occurrence of a certain element in an array.  
 Will return the index of the element if it exists, otherwise
 will return **-1** if it doesn't find anything.
 `const elementToFind = array.lastIndexOf(element)`
@@ -1421,7 +1421,7 @@ Brackets notation:`objectName['propertyToAdd'] = value` // allows variables to b
 
 On existing property:
 Dot notation :`objectName.existingPropertyToUpdate = value`
-Brackets notation:`objectName['existin gPropertyToUpdate'] = value`
+Brackets notation:`objectName['existingPropertyToUpdate'] = value`
 
 ### Delete
 
@@ -1853,7 +1853,7 @@ somePromise()
 
 ### finally()
 
-The **finally** keyword can be used to run any code once the promise has settled, wheither it was resolved or rejected.
+The **finally** keyword can be used to run any code once the promise has settled, whether it was resolved or rejected.
 
 ```javascript
 somePromise()
@@ -1915,7 +1915,7 @@ It also makes the code more readable and makes it look like synchronous code as 
 Call **async** on the function that returns the promise, then **await** on the promise itself.
 
 ```javascript
-async functionRetuningThePromise = () =>{
+async functionReturningThePromise = () =>{
   await pr = promiseFunction()
 }
 ```
@@ -1925,7 +1925,7 @@ async functionRetuningThePromise = () =>{
 Use **try/catch** to handle errors:
 
 ```javascript
-async functionRetuningThePromise = () =>{
+async functionReturningThePromise = () =>{
   try{
     await pr = promiseFunction() // if an error occurs here, it will be caught in the catch statement below
   }catch(err){
@@ -1977,7 +1977,7 @@ Will transform the xhr response into the desired type:
 Creating a XMLHttpRequest object:
 `const xhr = new XMLHttpRequest()`
 
-### confituring the request
+### Configuring the request
 
 `xhr.open('Http method','endPoint','data')` // will accept some arguments to configure the request.  
 Http methods:
@@ -2105,7 +2105,7 @@ reader.onload = () => {
 reader.readAsDataURL([fileToRead]);
 ```
 
-**onload** and **loadend** are basically the same but loadend holds more informations
+**onload** and **loadend** are basically the same but loadend holds more information
 
 ## Hoisting
 

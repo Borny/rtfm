@@ -167,7 +167,7 @@ TLSPSKIdentity=[PSK-Identity] # e.g: PSK-Identity=Host-A
 sudo service zabbix-agent restart
 ```
 
-On the Zabbix interface update the encrytion details of the host: 
+On the Zabbix interface update the encryption details of the host: 
 
 - Go to Data Collection -> Hosts -> Host => Encryption
 - Connections to host: PSK

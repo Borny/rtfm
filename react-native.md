@@ -145,8 +145,8 @@ Prevents infinite loop
 
 ### TouchableNativeFeedback : Android only
 
-- dislays the device native style :
-  => For exemple On Android, a button will have a ripple effect but not on iOS.
+- displays the device native style :
+  => For example on Android, a button will have a ripple effect but not on iOS.
 
 ```javascript
 import { TouchableNativeFeedback, Platform } from "react-native";
@@ -219,7 +219,7 @@ const [inputChangeHandler] = inputValue => {
   Params:
 - keyExtractor: the id of each item
 - data: array from which the list will be displayed
-- renderItem: each item of the array that will be rendered. Usualy a function, **must not be called - no _()_**
+- renderItem: each item of the array that will be rendered. Usually a function, **must not be called - no _()_**
 - numColumns: number of columns, default is one
   ```javascript
   <FlatList
@@ -339,7 +339,7 @@ props.navigation.navigate([routeName], {
 Getting the data in the nested component:
 
 ```javascript
-const [variabelName] = props.navigation.getParam("[dataName]");
+const [variableName] = props.navigation.getParam("[dataName]");
 ```
 
 ### Tabs Navigator
@@ -398,7 +398,7 @@ ComponentName.navigationOptions = {
 import { createMaterialBottomTabNavigator } from "react-navigation-material-bottom-tabs";
 ```
 
-## useScreen _depracated_
+## useScreen _deprecated_
 
 ## enableScreens instead
 
@@ -571,7 +571,7 @@ import {[libraryName] } from '@expo/vector-icons';
 ### Redux Thunk
 
 `npm install --save redux-thunk`
-Redux Middleware: changes the actions creaters, enables asynchronous behavior like:
+Redux Middleware: changes the actions creators, enables asynchronous behavior like:
 
 - sending an http request and then dispatch the action
 

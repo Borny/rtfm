@@ -162,7 +162,7 @@ On the page that should display the menu:
 </ion-header>
 ```
 
-Open the menu programatically:
+Open the menu programmatically:
 ```javascript
 import {MenuController} from '@angular/ionic';
 

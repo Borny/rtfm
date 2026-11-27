@@ -4,7 +4,7 @@
 - [LoRa vs LoRaWAN](#lora-vs-lorawan)
 - [Protocols used in IoT](#protocols-used-in-iot)
 - [Frequencies](#frequencies)
-- [Spred spectrum](#spread-spectrum)
+- [Spread spectrum](#spread-spectrum)
 - [Downlinks and Uplinks](#downlinks-and-uplinks)
 - [Embedded Systems](#embedded-systems)
 - [IoT](#iot)
@@ -50,7 +50,7 @@ LoRaWAN network architecture is typically laid out in a star-of-stars topology i
 - 2.4 GHz => Zigbee, BLE, WiFi
 - 5 GHz => WiFi
 
-For each message the device changes the freaquency.
+For each message the device changes the frequency.
 
 ## Spread spectrum
 
@@ -133,7 +133,7 @@ The LoRaWAN frame is composed of:
 - **Integrity**: Nobody can change the transmitted frame/data
 - **Confidentiality**: Nobody can read the transmitted frame/data
 
-The `authenticiy` and `confidentiality` are ensured by the `Device EUI` and the `Application EUI` => Network Session Key (`NwkSKey`), used for Authentication
+The `authenticity` and `confidentiality` are ensured by the `Device EUI` and the `Application EUI` => Network Session Key (`NwkSKey`), used for Authentication
 
 The `integrity` is ensured by the `Message Integrity Code (MIC)`. => Application Session Key (AppSKey) => Encrypts the user payload
 
@@ -155,7 +155,7 @@ When an uplink is made the device opens two receive windows (or time slots) call
 
 ## Activation modes
 
-- **`OTAA` (Over The Air Activation)**: The device sends a join request to the `join server` then the join serverFadr sends a join accept to the device with the `NwkSKey` and the `AppSKey`. The device sends the following information: `DevEUI, AppEUI/JoinEUI`.  
+- **`OTAA` (Over The Air Activation)**: The device sends a join request to the `join server` then the join server sends a join accept to the device with the `NwkSKey` and the `AppSKey`. The device sends the following information: `DevEUI, AppEUI/JoinEUI`.  
 <!-- TEMP: complete this information -->
 
 - **`ABP` (Activation By Personalization)**: The device is pre-configured with the NwkSKey and the AppSKey.
@@ -168,12 +168,12 @@ The Network Server will drop duplicate messages.
 
 The `DevAddr` is a 4-byte address used to identify the device. It is assigned by the network server during the join procedure. The `DevAddr` is used by the network server to identify the device and route the messages to the correct application server.
 
-Difference between Devadrr and DevEUI ?
+Difference between DevAddr and DevEUI ?
 
 The `DevEUI` is a 64-bit unique identifier for the device. It is assigned by the device manufacturer and is used to identify the device on the network. The `DevEUI` is used by the network server to authenticate the device during the join procedure.
 
 - DevEUI: Device EUI, unique identifier
-- DevAdrr: Device Address, used to identify the device
+- DevAddr: Device Address, used to identify the device
 - NwkSKey: Network Session Key, used for Authentication
 - AppSKey: Application Session Key, used to encrypt the user payload
 
@@ -249,7 +249,7 @@ Device configuration (on the device)
 
 For `ABP` mode:
 
-- `DevAdrr`
+- `DevAddr`
 - `nwkSKey`
 - `appSKey`
 
@@ -262,7 +262,7 @@ For `OTAA` mode:
 
 LoRaWAN OSI model:
 
-- `Physical layer` (PHY Layer): Reponsible for the LoRa modulation, Spreading factor, Bandwidth, Coding rate
+- `Physical layer` (PHY Layer): Responsible for the LoRa modulation, Spreading factor, Bandwidth, Coding rate
 - `MAC Layer`: LoRaWAN
 - `App Layer`: User data
 
@@ -316,7 +316,7 @@ LoRaWAN servers:
 
 The `IoT platform` will `send` a **GET request** to the server to get the data.  
 
-Drawbacks of the HTTP GET rmethod:
+Drawbacks of the HTTP GET method:
 
 - it is not a real-time protocol. It is a request-response protocol, which means that the client must send a request to the server to get the data
 - HTTP is not suitable for real-time applications because it is not designed to handle a large number of requests at the same time
@@ -327,7 +327,7 @@ Drawbacks of the HTTP GET rmethod:
 The `LoRaWAN server` will send a **POST request** to the IoT platform to send the data.  
 Then the IoT platform can in turn send a POST request to the LoRaWAN server to send an `order` or just an `acknowledgment` that the `message was received`.
 
-Drawbacks of the HTTP POST rmethod:
+Drawbacks of the HTTP POST method:
 
 - The message will be lost if the IoT server is down while the POST request is being sent
 - If multiple IoT platforms are connected then all the configuration has to be made

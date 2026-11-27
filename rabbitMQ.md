@@ -71,7 +71,7 @@ RabbitMQ => AMQP Protocol => AMQP Message
 AMQP is an open standard application layer protocol.
 
 - Designed for asynchronous communication
-- Plateform independent
+- Platform independent
 - Technology independent (many SDKs)
 
 ### AMQP Messages
@@ -300,7 +300,7 @@ Open three terminals:
 - shell three :  `node new-task.js first message..` then `node new-task.js second message...`
 
 Shell one will receive the **first message** and shell 2 will receive the **second message**.  
-The messages are distributed evenly accross all instances of consumers: this is called **round-robin**.
+The messages are distributed evenly across all instances of consumers: this is called **round-robin**.
 
 ## Acknowledgment
 
@@ -599,7 +599,7 @@ receiveHeaders()
 
 The fanout exchange type broadcasts all the messages it receives to all the queues it knows.
 
-List exhanges:  
+List exchanges:  
 `sudo rabbitmqctl list_exchanges`
 
 ### Consistent hash
@@ -621,7 +621,7 @@ For instance when sending directly to a queue:
 Publishing to a specific exchange:  
 `channel.publish('logs', '', Buffer.from('Hello World!'))`  
 The first parameter is the name of the exchange.  
-The second parameter is the name of the queue. If no name is privided (an empty string) then a **temporary queue** will be created by the amqp.node client.  
+The second parameter is the name of the queue. If no name is provided (an empty string) then a **temporary queue** will be created by the amqp.node client.  
 The third parameter is the message to be sent.
 
 A temporary queue **will be deleted** once every consumers disconnect from the exchange:  
@@ -848,7 +848,7 @@ dlxSend()
 Receive:
 
 ```javascript
-// dlx-reveive.js
+// dlx-receive.js
 import { connect } from 'amqplib'
 
 async function dlx() {
@@ -903,7 +903,7 @@ RabbitMQ nodes are identified by **node names**. A node name consists of two par
 **Scale in** => **decreasing** the number of servers
 
 => **Need to run the instances with the same erlang cookie**
-=> **It is recommanded to use an odd number of nodes**  
+=> **It is recommended to use an odd number of nodes**  
 Create a new instance:  
 
 ## Alarms

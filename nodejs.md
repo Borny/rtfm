@@ -10,7 +10,7 @@
 - Create server
 - Auto restart of the server: nodemon
 - Request
-- CORS: Cross-Origin Ressource Sharing
+- CORS: Cross-Origin Resource Sharing
 - [ExpressJs](#expressjs)
 - Response methods
 - Middleware
@@ -188,11 +188,11 @@ Buffer = bus stop: will allow us to transform data
 
 ---
 
-## CORS: Cross-Origin Ressource Sharing
+## CORS: Cross-Origin Resource Sharing
 
 ---
 
-Ressources that are shared accross different URLs will not be accepted by the browsers by default. If the client runs on a different server than the backend then it is necessary to allow CORS policy.  
+Resources that are shared across different URLs will not be accepted by the browsers by default. If the client runs on a different server than the backend then it is necessary to allow CORS policy.  
 In the **app.js**:
 
 ```javascript
@@ -213,7 +213,7 @@ app.use((req, res, next) => {
 
 ---
 
-Install Express.js as a depedency:  
+Install Express.js as a dependency:  
 `npm i --save express`
 
 Import Express in the js file:  
@@ -320,7 +320,7 @@ Request => Middleware => Middleware => Response
 **It basically is a big chain of middlewares.  
 Each middleware can do something with the request.**
 
-Function that runs between each request. It will execute some code on each request. It is useful for spliting the code into several functions(each of them being a middleware), instead of having one big function that does everything.
+Function that runs between each request. It will execute some code on each request. It is useful for splitting the code into several functions(each of them being a middleware), instead of having one big function that does everything.
 
 ```javascript
 const express = require('express');
@@ -510,7 +510,7 @@ What the user sees. e.g: HTML files
 ### Controllers
 
 Handles the logic between views and models, connects them. Should only make sure that the two can communicate.  
-They are slipt between Middleware functions.
+They are split between Middleware functions.
 
 ---
 
@@ -639,7 +639,7 @@ In the routes, import the sub-modules from the **express-validator** module usin
 `const {check, body} = require('express-validator')`  
 Then use it in the route:  
 `router get('url', check(email).isEmail().withMessage('Please enter a valid email'), postSignUp)` // will check the email entered and return errors if not valid.  
-`router get('url', [body('title').trim().isLength({min:5}).body('content').trim()], postSignUp)` // will check the title and content properties for white spaces and mininum length.
+`router get('url', [body('title').trim().isLength({min:5}).body('content').trim()], postSignUp)` // will check the title and content properties for white spaces and minimum length.
 
 In the controller file, import the sub-module:
 
@@ -779,7 +779,7 @@ Given the **same input** the **output** will always be the **same**.
 Since the hash of a string is always the same, a malicious person can try to hack into the database by providing the hashed version of very common passwords. And if there is a match then that person can ??? the original string.
 
 ```javascript
-import { randomBytes } from 'cryto' // crypto is a NodeJS module
+import { randomBytes } from 'crypto' // crypto is a NodeJS module
 
 randomBytes(8) => returns a Buffer (= Array) that will be converted to a string
 ```

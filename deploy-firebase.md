@@ -1,4 +1,4 @@
-# Deploying a projet to Firebase hosting
+# Deploying a project to Firebase hosting
 
 Install the firebase CLI:  
 `npm install -g firebase-tools`  

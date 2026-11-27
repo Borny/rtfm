@@ -19,7 +19,7 @@
 
 `ls` => will list the files and folders in the required directory  
 `ls -a` => will list all files and folders including the hidden ones (starting with **.**, e.g: .bash_alias)
-`ls -l` => will list the files and folders with informations like owners, permissions and size
+`ls -l` => will list the files and folders with information like owners, permissions and size
 `ll` => same as `ls -l` but will also display hidden files
 
 ### cd
@@ -82,7 +82,7 @@ Create a _bash_aliases_ file to command shortcuts:
 `sudo nano ~/.bash_aliases` => to update the file  
 
 ```bash
-alias <alias_name>="<commandto run>"
+alias <alias_name>="<command to run>"
 e.g: 
 alias gis="git status" => will run the "git status" command
 alias godev="cd ~/dev" => will navigate to the "dev" directory
@@ -102,7 +102,7 @@ Terminate everything:
 `wsl --shutdown`
 `sudo killall -r '.*'`  
 
-Terminate specific disto:  
+Terminate specific distro:  
 `wsl -t <DistroName>`  
 
 ## Restart WSL 2

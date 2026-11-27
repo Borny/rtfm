@@ -7,7 +7,7 @@
 ---
 
 Install **npm** in the project with `npm init`
-Then install **webpack** as a third party package aswell as the **webpack cli**:
+Then install **webpack** as a third party package as well as the **webpack cli**:
 `npm i --save-dev webpack webpack-cli`
 **or**
 `npm i -D webpack webpack-cli`
@@ -22,7 +22,7 @@ Running a new script requires the **run** keyword: `npm run scriptToRun`
 
 ---
 
-Loarders are used to perform different tasks: JS, HTML, Sass, LiveReloading...
+Loaders are used to perform different tasks: JS, HTML, Sass, LiveReloading...
 
 - HTML
 - Babel

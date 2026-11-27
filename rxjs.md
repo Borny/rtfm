@@ -18,7 +18,7 @@
 ## Overview
 
 **Subscribe** to an **Observable** is the equivalent of **calling** a **function**.  
-An Observable alone won't do anythind unless an **observer** subscribes to it.
+An Observable alone won't do anything unless an **observer** subscribes to it.
 
 Observable - subscribe - Observer
 
@@ -28,7 +28,7 @@ Observer is the **argument** of the **subscribe** method.
 
 ## Subject
 
-It allows you to pass data accross the entire app. 
+It allows you to pass data across the entire app. 
 Create a subject in a service and pass it some data. This data will then be available to any component that subscribes to it.
 
 **Service/Directive :**
@@ -59,7 +59,7 @@ method(){
 ```
 ## BehaviorSubject
 
-It allows you to pass data accross the entire app with an initial value. 
+It allows you to pass data across the entire app with an initial value. 
 Create a BehaviorSubject in a service and pass it some data. This data will then be available to any component that subscribes to it.
 
 **Service/Directive :**

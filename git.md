@@ -121,7 +121,7 @@ Will go back to the desired commit:
 
 ## Stash
 
-Git stash saves the uncommited work:
+Git stash saves the uncommitted work:
 
 - [push](#push)
 - [clear](#clear)
@@ -247,7 +247,7 @@ Then use this command to push the key to the remote server, modifying it to matc
 
 _Deploying on infomaniaks with Angular Ionic_  
 `ionic build --prod` to build the production version in the **www** folder  
-`git push infomanik master` This will push the code directly on the remote branch **infomaniak**
+`git push infomaniak master` This will push the code directly on the remote branch **infomaniak**
 
 ### Angular deploy
 
@@ -322,7 +322,7 @@ Git clone using SSH requires the client's key to be stored in Github.
 
 Display the **branch name** in the Bash prompt.
 
-Open the _.bashrc_ file in editing mmode:  
+Open the _.bashrc_ file in editing mode:  
 
 `nano ~/.bashrc`
 

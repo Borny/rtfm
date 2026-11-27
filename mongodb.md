@@ -19,7 +19,7 @@ Install:
 `https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/`
 
 Commands  
-`mongod` : will start the server / database (migth need **sudo**)  
+`mongod` : will start the server / database (might need **sudo**)  
 `mongod --dbpath ~/data/db` : **/data/db** is the default target. Use a different path if the database folder has been created somewhere else.  
 `mongod --port 27017` : **27017** is the default port. Use a different port if needed.  
 `cls`: clears the window by scrolling to the top  
@@ -43,7 +43,7 @@ Working with database, collections and documents:
 - Update
 - Delete
 - Projection
-- Embbeded documents
+- Embedded documents
 - Dropping database and collection
 
 ### Create
@@ -141,7 +141,7 @@ Will return the required fields of each documents:
 `db.collectionName.deleteMany({filter: value})`: will delete all the documents that matches the filter  
 `db.collectionName.deleteMany({})`: will delete all documents
 
-### Embbeded documents
+### Embedded documents
 
 `db.collectionName.updateMany({}, {$set:{key: {embeddedKey1: value,embeddedKey2: value }})`  
 Documents can have arrays as values  
@@ -350,7 +350,7 @@ $unwind
 
 ---
 
-int(32): NumberInt(), will save up space. Perfect for simple intergers like age  
+int(32): NumberInt(), will save up space. Perfect for simple integers like age  
 int(64): NumberLong()  
 doubles(64): **Default type**  
 high precision doubles(128): NumberDecimal(), will take more space but is necessary when doing calculations

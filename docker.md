@@ -196,7 +196,7 @@ Named Volumes will persist even when the Container is removed.
 
 ### Bind Mount
 
-It is a specified path on the host machine which is mapped to some container-internal path. It is usefull when providing live data to the Container as no **rebuild** is needed.
+It is a specified path on the host machine which is mapped to some container-internal path. It is useful when providing live data to the Container as no **rebuild** is needed.
 
 ### Read Only Volumes
 
@@ -253,7 +253,7 @@ It is possible to make http request by default with no additional settings.
 
 #### Container IP
 
-- Find the Container IP with: `docker container inspect [containerName]` under the field: "IPAdrress"
+- Find the Container IP with: `docker container inspect [containerName]` under the field: "IPAddress"
 - Replace **localhost** with the IP
 
 #### Container name

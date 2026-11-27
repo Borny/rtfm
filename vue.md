@@ -222,7 +222,7 @@ methods: {
 
 ### v-once
 
-Will kepp the initial value of a property
+Will keep the initial value of a property
 
 ```html
 <input type="text" v-on:input="methodToCall" />
@@ -313,7 +313,7 @@ const app = Vue.createApp({
 
 ## Watchers
 
-Watchers are used to watch property/data changes. They are usefull for _behind the scene_ actions.
+Watchers are used to watch property/data changes. They are useful for _behind the scene_ actions.
 They are not referenced in the template. They are only present in the JS file.
 
 ```javascript
@@ -369,7 +369,7 @@ This will **remove** or **add** an element from the DOM depending on a condition
 `<p v-if="true">This paragraph will be rendered in the DOM</p>`
 `<p v-else>This paragraph will not be rendered in the DOM</p>`
 
-`<p v-if="array.length">This paragraph will be rendered in the DOM if the aray length is superior to 0</p>`
+`<p v-if="array.length">This paragraph will be rendered in the DOM if the array length is superior to 0</p>`
 `<p v-else-if="!array.length">This paragraph will be rendered in the DOM if the array length is equal to 0</p>`
 !Important => `v-else` should appear in the tag directly after the tag that has the `v-if` directive
 
@@ -594,7 +594,7 @@ Parent component:
 Child component:
 
 The object **$emit** will be used to emit some values. It accepts as many arguments as we wish, but the first one will be the name of the event that will be used in the template of the parent component (@nameOfTheEvent="..."). The other arguments will be the data passed in the event.
-The propery **emit** will list all the events emitted by the child component. It is not required but will help in the development process as it can show warnings in the console just like the **props** property does.
+The property **emit** will list all the events emitted by the child component. It is not required but will help in the development process as it can show warnings in the console just like the **props** property does.
 
 ```html
 <template>
@@ -664,7 +664,7 @@ Second component:
 </script>
 ```
 
-Final component. This component can retrive the data of the ancestor component using **Inject**:
+Final component. This component can retrieve the data of the ancestor component using **Inject**:
 
 ```html
 <template>
@@ -709,7 +709,7 @@ const router = createRouter({
   history: createWebHistory(),
   routes: [
     { path: "/", redirect: "/coaches" },
-    { path: "/coaches", component: SomeComponentName }, // this comopent will be loaded when the route is requested
+    { path: "/coaches", component: SomeComponentName }, // this component will be loaded when the route is requested
   ],
 });
 ```
@@ -845,7 +845,7 @@ Vue provides functions for the different life cycles:
 - onBeforeUnmount
 - onUnmounted
 
-=> There is an exeption for **createApp** and **beforeCreate** as these two are basically called inside the **setup()** method. So any code that would run inside them can be called in the **setup()** method.
+=> There is an exception for **createApp** and **beforeCreate** as these two are basically called inside the **setup()** method. So any code that would run inside them can be called in the **setup()** method.
 
 ```html
 <script>
@@ -935,7 +935,7 @@ In some other component:
 
 ### Named slot
 
-Multiple **slots** can be uesd by _naming_ them. Only one slot can be used as **default**, all others must be named:
+Multiple **slots** can be used by _naming_ them. Only one slot can be used as **default**, all others must be named:
 
 ```html
 <template>
@@ -1088,7 +1088,7 @@ Components can be loaded using the **component** tag:
 
 ### Keep Alive
 
-The **keep-alive** tag will keep the component in the cache, so the component wil not be _destroyed_, it will not be removed from the DOM :
+The **keep-alive** tag will keep the component in the cache, so the component will not be _destroyed_, it will not be removed from the DOM :
 
 ```html
 <template>
@@ -1138,7 +1138,7 @@ The **teleport** tag allows any content to be placed at the desired position in 
         type="text"
         v-model.trim="userName"
       />
-      // the value will be trimed by default
+      // the value will be trimmed by default
     </div>
     <div class="form-control">
       <label for="age">Your Age (Years)</label>
@@ -1241,12 +1241,12 @@ Parent component:
 
 ```html
 <template>
-  <customp-form-control v-model="nameOfEvent"></customp-form-control>
+  <custom-form-control v-model="nameOfEvent"></custom-form-control>
   // same as :
-  <customp-form-control
+  <custom-form-control
     :model-value=""
     @update:modelValue=""
-  ></customp-form-control>
+  ></custom-form-control>
 </template>
 ```
 
@@ -1626,7 +1626,7 @@ import { createRouter, createWebHistory } from "vue-router";
 
 import CoachDetail from "./pages/coaches/CoachDetail.vue";
 import CoachesList from "./pages/coaches/CoachesList.vue";
-import CoachRegistation from "./pages/coaches/CoachRegistration.vue";
+import CoachRegistration from "./pages/coaches/CoachRegistration.vue";
 import ContactCoach from "./pages/requests/ContactCoach.vue";
 import RequestsReceived from "./pages/requests/RequestsReceived.vue";
 import UserAuth from "./pages/auth/UserAuth.vue";
@@ -1648,7 +1648,7 @@ const router = createRouter({
     },
     {
       path: "/register",
-      component: CoachRegistation,
+      component: CoachRegistration,
       meta: { requiresAuth: true },
     }, // this route requires to be authenticated
     {
@@ -1819,7 +1819,7 @@ Vue has **transition events** that can be listened to :
 
 ### Disabling CSS Transitions
 
-The CSS classes can be disabled if the animations are only controled with Javascript, this can improve performance as Vue won't parse the CSS files :
+The CSS classes can be disabled if the animations are only controlled with Javascript, this can improve performance as Vue won't parse the CSS files :
 
 Add `:css="false"` to the transition tag.
 

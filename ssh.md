@@ -12,7 +12,7 @@
 
 ## About
 
-SSH - Secure Socket Shell - Secure Shell: is a **cryptographyc network protocol** just like **http** is another type of protocol.
+SSH - Secure Socket Shell - Secure Shell: is a **cryptographic network protocol** just like **http** is another type of protocol.
 
 ## SSH daemon
 
