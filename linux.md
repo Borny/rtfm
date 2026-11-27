@@ -2,7 +2,7 @@
 
 - [Basic commands](#basic-commands)
 - [Permissions](#permissions)
-- [bash_aliases](#bash_aliases)
+- [Bash aliases](#bash-aliases)
 - [Kill WSL2](#kill-wsl2)
 - [Restart WSL2](#restart-wsl-2)
 - [Kill node process](#kill-node-process)

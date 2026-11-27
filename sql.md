@@ -1,29 +1,29 @@
 # SQL
 
-- SQL command / statement
+- [SQL command / statement](#sql-command--statement)
 - [MySQL](#mysql)
-- PostgreSQL
-- Data types
-- Create
-- Delete/Drop
+- [PostgreSQL](#postgresql)
+- [Data types](#data-types)
+- [Create](#create)
+- [Delete/Drop](#deletedrop)
 - [Update/Alter](#updatealter)
-- Check constraint
-- Unique identifier
+- [Check constraint](#check-constraint)
+- [Unique identifier](#unique-identifier)
 - [CRUD operations](#crud-operations)
-- Views
-- JOIN
-- Foreign Key
-- Relations
-- Aggregate functions
-- Filter
-- Window Functions
-- Mathematical Functions
-- String Functions
-- Date Functions
-- Pattern Matching
-- Conditional Expressions
-- Transactions
-- Indexes
+- [Views](#views)
+- [JOIN](#join)
+- [Foreign Key](#foreign-key)
+- [Relations](#relations)
+- [Aggregate functions](#aggregate-functions)
+- [Filter](#filter)
+- [Window Functions](#window-functions)
+- [Mathematical Functions](#mathematical-functions)
+- [String Functions](#string-functions)
+- [Date Functions](#date-functions)
+- [Pattern Matching](#pattern-matching)
+- [Conditional Expressions](#conditional-expressions)
+- [Transactions](#transactions)
+- [Indexes](#indexes)
 - [MySQL & NodeJS](#mysql--nodejs)
 
 ---
@@ -41,9 +41,9 @@ It should end with a semi-colon.
 
 ## MySQL
 
-- Install Windows
-- MySQL Service
-- MySQL Shell
+- [Install Windows](#install-windows)
+- [MySQL Service](#mysql-service)
+- [MySQL Shell](#mysql-shell)
 - [Install Ubuntu](#install-ubuntu)
 
 ### Install Windows
@@ -130,7 +130,7 @@ Remove MySQL data: `sudo rm -rf /etc/mysql /var/lib/mysql`
 
 ## PostgreSQL
 
-- Install
+- [Install](#install)
 
 ### Install
 
@@ -141,11 +141,11 @@ Install the default packages.
 
 ## Data types
 
-- text
-- numeric
-- date
-- other
-- files
+- [text](#text)
+- [numeric](#numeric)
+- [date](#date)
+- [other](#other)
+- [files](#files)
 
 ### text
 
@@ -180,11 +180,11 @@ Files are **NOT** stored in a database as they are not primitive types. Instead 
 
 ## Create
 
-- Database
-- Table
-- Default values
-- NOT NULL
-- Generated Columns
+- [Database](#database)
+- [Table](#table)
+- [Default values](#default-values)
+- [NOT NULL](#not-null)
+- [Generated Columns](#generated-columns)
 
 ### Database
 
@@ -261,8 +261,8 @@ CREATE TABLE users (
 
 ## Delete/Drop
 
-- Database
-- Table
+- [Database](#database-1)
+- [Table](#table-1)
 
 ### Database
 
@@ -328,7 +328,7 @@ ADD CONSTRAINT cost_constraint CHECK (cost < 1500)
 
 ## Unique identifier
 
-- PRIMARY KEY
+- [PRIMARY KEY](#primary-key)
 
 To create a unique field value (required for ids), use the UNIQUE, PRIMARY KEY keywords.
 
@@ -363,10 +363,10 @@ CREATE TABLE trips (
 
 ## CRUD operations
 
-- Create/Insert
-- Read/Select
-- Update
-- Delete
+- [Create/Insert](#createinsert)
+- [Read/Select](#readselect)
+- [Update](#update)
+- [Delete](#delete)
 
 ### Create/Insert
 
@@ -519,10 +519,10 @@ SELECT name FROM vip_user
 
 ## JOIN
 
-- LEFT JOIN
-- INNER JOIN
-- RIGHT JOIN
-- UNION
+- [LEFT JOIN](#left-join)
+- [INNER JOIN](#inner-join)
+- [RIGHT JOIN](#right-join)
+- [UNION](#union)
 
 Use **JOINS** to merge data from different tables
 
@@ -622,10 +622,10 @@ DROP COLUMN device_type_id;
 
 Tables can have different types of Relations:
 
-- One-to-One
-- One-to-Many
-- Many-to-Many
-- Self-Referencing
+- [One-to-One](#one-to-one)
+- [One-to-Many](#one-to-many)
+- [Many-to-Many](#many-to-many)
+- [Self-Referencing](#self-referencing)
 
 ### One-to-One
 
@@ -674,8 +674,8 @@ CREATE TABLE members (
 
 ## Filter
 
-- WHERE
-- HAVING
+- [WHERE](#where)
+- [HAVING](#having)
 
 ### WHERE
 
@@ -768,9 +768,9 @@ FROM games
 
 ## Pattern Matching
 
-- LIKE
-- EXISTS
-- IN / NOT IN
+- [LIKE](#like)
+- [EXISTS](#exists)
+- [IN / NOT IN](#in--not-in)
 
 ### LIKE
 
@@ -883,9 +883,9 @@ ROLLBACK <savepoint_name> -- Go back to the savepoint
 
 **Indexes** help boost the queries by **creating** a **new table** from a desired column which is **often used** for the query but **doesn't change** value too **often**. It needs to be used with a statement with a **WHERE** clause.
 
-- Performance analysis
-- CREATE
-- DROP
+- [Performance analysis](#performance-analysis)
+- [CREATE](#create-1)
+- [DROP](#drop)
 
 ### Performance analysis
 

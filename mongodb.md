@@ -1,11 +1,17 @@
 # MongoDB
 
-- Local use
-- CRUD operations
-- Data type
-- Relations
-- Schema Validation
-- Indexes
+- [Local use](#local-use)
+- [CRUD operations](#crud-operations)
+- [Data type](#data-type)
+- [Relations](#relations)
+- [Schema Validation](#schema-validation)
+- [Indexes](#indexes)
+- [Geospatial data](#geospatial-data)
+- [Aggregation framework](#aggregation-framework)
+- [Numbers](#numbers)
+- [Security](#security)
+- [Performance](#performance)
+- [MONGODB Certificate](#mongodb-certificate)
 
 ---
 
@@ -38,13 +44,13 @@ Working with database, collections and documents:
 
 ---
 
-- Create
-- Read
-- Update
-- Delete
-- Projection
-- Embedded documents
-- Dropping database and collection
+- [Create](#create)
+- [Read](#read)
+- [Update](#update)
+- [Delete](#delete)
+- [Projection](#projection)
+- [Embedded documents](#embedded-documents)
+- [Dropping database and collection](#dropping-database-and-collection)
 
 ### Create
 

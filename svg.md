@@ -18,6 +18,9 @@
 - [Transformations](#transformations)
 - [Patterns](#patterns)
 - [defs](#defs)
+- [Gradients](#gradients)
+- [clipPath](#clippath)
+- [Filters](#filters)
 
 ## About
 

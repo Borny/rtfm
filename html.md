@@ -1,17 +1,18 @@
 # HTML
 
-- Tags
-- Forms
+- [Tags](#tags)
+- [Forms](#form)
+- [Protocols](#protocols)
 
 ---
 ## Tags
 ---
-- acronym
-- ins/del
-- abbr
-- wbr
-- base
-- small
+- [acronym](#acronym)
+- [ins/del](#insdel)
+- [abbr](#abbr)
+- [wbr](#wbr)
+- [base](#base)
+- [small](#small)
 
 ### acronym
 
@@ -59,8 +60,8 @@ Will display some phrasing content one font-size smaller than its parent.
 
 Will send the values of the inputs present in the form: input, textarea, radio, checkbox, select...
 
-- form
-- input
+- [form](#form-1)
+- [input](#input)
 
 ### form
 ```html

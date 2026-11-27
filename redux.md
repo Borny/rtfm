@@ -1,5 +1,12 @@
 # Redux
 
+- [Actions](#actions)
+- [Reducers](#reducers)
+- [Stores](#stores)
+- [Combine Reducer](#combine-reducer)
+- [Get the properties](#get-the-properties)
+  - [useSelector()](#useselector)
+
 ```javascript
 ```
 

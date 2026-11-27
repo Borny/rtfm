@@ -5,10 +5,10 @@ Install the firebase CLI:
 
 ## Using Angular
 
-- Build the angular project
-- Authenticate to firebase
-- Init the firebase project
-- Deploy the project 
+- [Build the angular project](#build-the-angular-project)
+- [Authenticate to firebase](#authenticate-to-firebase)
+- [Init the firebase project](#init-the-firebase-project)
+- [Deploy the project](#deploy-the-project)
 
 ### Build the Angular project
 

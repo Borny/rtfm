@@ -3,6 +3,7 @@
 - [Install](#install)
 - [Login](#login)
 - [Logout](#logout)
+- [Add remote](#add-remote)
 - [git push](#git-push)
 - [logs](#logs)
 

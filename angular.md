@@ -1,19 +1,25 @@
 # Angular Cheat Sheet
 
-- Angular CLI
-- Types
-- Binding
-- HostBinding
-- HostListener
-- Directives
-- Services
-- Routing
-- Forms
-- Pipes
-- HTTP request
-- Authentication
-- NGXS / NGRX
-- Test
+- [Angular CLI](#angular-cli)
+- [Types](#types)
+- [Binding](#binding)
+- [HostBinding](#hostbinding)
+- [HostListener](#hostlistener)
+- [Directives](#directives)
+- [Services](#services)
+- [Routing](#routing)
+- [Forms](#forms)
+- [Pipes](#pipes)
+- [HTTP request](#http-request)
+- [Interceptors](#interceptors)
+- [Authentication](#authentication)
+- [Animations](#animations)
+- [Local Storage](#local-storage)
+- [AOT vs JIT](#aot-vs-jit)
+- [SSR](#ssr)
+- [PWA - Service Workers](#pwa---service-workers)
+- [NGXS / NGRX](#ngxs--ngrx)
+- [Test](#test)
 
 ---
 
@@ -700,12 +706,12 @@ https://medium.com/angular-in-depth/adding-ngrx-to-your-existing-applications-31
 
 ## Test
 
-- Integration test
-- Unit test
-- Suites
-- Specifications
-- Structure of a test
-- Filter testing
+- [Integration test](#integration-test)
+- [Unit test](#unit-test)
+- [Suites](#suites)
+- [Specifications](#specifications)
+- [Structure of a test](#structure-of-a-test)
+- [Filter testing](#filter-testing)
 - Fixture => wraps the component
 - DebugElement => wraps the native DOM element (the HTML template: app-component-name)
 
@@ -713,7 +719,7 @@ https://medium.com/angular-in-depth/adding-ngrx-to-your-existing-applications-31
 
 An **Integration test** includes ('integrates') the dependencies.
 
-### Suites
+### Unit test
 
 An **Unit test** replaces the dependencies with fakes in order to isolate the code under test.  
 Replacing a dependency is called **stubbing** or **mocking**.
@@ -753,9 +759,9 @@ describe('suite description', () => {
 
 A test consists generally of three phases:
 
-- Arrange
-- Act
-- Assert
+- [Arrange](#arrange)
+- [Act](#act)
+- [Assert](#assert)
 
 #### Arrange
 
@@ -788,8 +794,8 @@ The code behavior is checked and verified: actual output compared to the expecte
 
 ### Filter testing
 
-- the 'f' prefix
-- with ng test
+- [the 'f' prefix](#the-f-prefix)
+- [with ng test](#with-ng-test)
 
 #### the 'f' prefix
 

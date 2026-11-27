@@ -1,6 +1,14 @@
 # AWS Transfer Family
 
 - [About](#about)
+- [VPC](#vpc)
+- [SFTP Server](#sftp-server)
+- [Subnets](#subnets)
+- [Elastic IP](#elastic-ip)
+- [Route Tables](#route-tables)
+- [Internet Gateway](#internet-gateway)
+- [Security Group](#security-group)
+- [ACL](#acl)
 
 ## About
 

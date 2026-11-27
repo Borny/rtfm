@@ -3,19 +3,19 @@
 ```javascript
 ```
 
-- Install
-- EXPO
-- Props
-- Style
-- React Hooks
-- Components
-- Navigation
-- Form
-- Methods/Objects
-- Fonts
-- Images
-- Icons
-- Firebase
+- [Install](#install)
+- [EXPO](#expo)
+- [Props](#props)
+- [Style](#style)
+- [React Hooks](#react-hooks)
+- [Components](#components)
+- [Navigation](#navigation)
+- [Form](#form)
+- [Methods/Objects](#methodsobject)
+- [Fonts](#fonts)
+- [Images](#image)
+- [Icons](#icons)
+- [Firebase](#firebase)
 
 ## Install
 

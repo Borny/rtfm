@@ -24,9 +24,9 @@ Running a new script requires the **run** keyword: `npm run scriptToRun`
 
 Loaders are used to perform different tasks: JS, HTML, Sass, LiveReloading...
 
-- HTML
-- Babel
-- Sass
+- [HTML](#html)
+- [Babel](#babel)
+- [Sass](#sass)
 
 ### HTML
 

@@ -2,23 +2,23 @@
 
 ## Overview
 
-- Accounts
-- About
-- Set up
-- Connecting to the database
-- Model file
-- Relations between collections
-- Methods provided by MongoDb/Mongoose
-- Storing data
-- Storing images
-- Fetching data
-- Deleting data
-- Updating data: put
-- Updating data: patch
-- Routing
-- Query parameters
-- Creating user
-- Login user
+- [Accounts](#accounts)
+- [About](#about)
+- [Set up](#set-up)
+- [Connecting to the database](#connecting-to-the-database)
+- [Model file](#model-file)
+- [Relations between collections](#relations-between-collections)
+- [Methods provided by MongoDb/Mongoose](#methods-provided-by-mongodbmongoose)
+- [Storing data](#storing-data)
+- [Storing images](#storing-images)
+- [Fetching data](#fetching-data)
+- [Deleting data](#deleting-data)
+- [Updating data: put](#updating-data)
+- [Updating data: patch](#updating-data)
+- [Routing](#routing)
+- [Query parameters](#query-parameters)
+- [Creating user](#creating-user)
+- [Login user](#login-user)
 
 ---
 
@@ -123,13 +123,13 @@ module.exports = mongoose.model('SchemaNameToExport', [SchemaName]); // if it do
 
 ---
 
-- save()
-- find()
-- findOne()
-- findById()
-- findByIdAndRemove()
-- select()
-- populate()
+- [save()](#save)
+- [find()](#find)
+- [findOne()](#findone)
+- [findById()](#findbyidid)
+- [findByIdAndRemove()](#findbyidandremoveid)
+- [select()](#select)
+- [populate()](#populate)
 
 ### save()
 

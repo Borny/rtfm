@@ -1,18 +1,18 @@
 # RXJS - Observables
 
-- Overview
-- Subject
-- BehaviorSubject
-- Unsubscribe
-- map
-- tap
-- exhaustMap
-- take
-- catchError - throwError
-- switchMap
-- retry
-- mapTo
-- merge
+- [Overview](#overview)
+- [Subject](#subject)
+- [BehaviorSubject](#behaviorsubject)
+- [Unsubscribe](#unsubscribe)
+- [map](#map)
+- [tap](#tap)
+- [exhaustMap](#exhaustmap)
+- [take](#take)
+- [catchError - throwError](#catcherror---throwerror)
+- [switchMap](#switchmap)
+- [retry](#retry)
+- [mapTo](#mapto)
+- [merge](#merge)
 
 
 ## Overview

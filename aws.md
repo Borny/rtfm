@@ -5,6 +5,7 @@
 - [Regions and AZs](#regions-and-azs)
 - [Access AWS Services](#access-aws-services)
 - [Pricing](#pricing)
+- [Services](#services)
 - [Security](#security)
 - [IAM](#iam-identity-and-access-management)
 - [Compute services](#compute-services)
@@ -29,12 +30,28 @@
 - [Step Functions](#step-functions)
 - [CloudWatch](#cloudwatch)
 - [XRay](#xray)
+- [AWS Batch](#aws-batch)
 - [CloudTrail](#cloudtrail)
 - [GuardDuty](#guardduty)
 - [WAF](#waf)
 - [Shield](#shield)
 - [KMS](#kms)
 - [Secrets Manager](#secrets-manager)
+- [Security Hub](#security-hub)
+- [SSO](#sso)
+- [Directory Service](#directory-service)
+- [Artifact](#artifact)
+- [Audit Manager](#audit-manager)
+- [Detective](#detective)
+- [Firewall Manager & Security Hub](#firewall-manager--security-hub)
+- [Cloud9](#cloud9)
+- [CodeCommit](#codecommit)
+- [CodeBuild](#codebuild)
+- [CodeGuru & DevOpsGuru](#codeguru--devopsguru)
+- [Well-Architected framework](#well-architected-framework)
+- [Acceptable Use Policy](#acceptable-use-policy)
+- [CodeDeploy](#codedeploy)
+- [Health Dashboard](#health-dashboard)
 
 ## About
 
@@ -149,8 +166,8 @@ Shared Responsibility Model: AWS is responsible for the things we can't control.
 The **root** account should never be used because it has unlimited rights. Create an **IAM** user instead and use it.  
 The **programmatic access keys** should be **deleted**.
 
-- Identities
-- Access management
+- [Identities](#identities)
+- [Access management](#access-management)
 
 ### Identities
 
@@ -243,6 +260,7 @@ The **security group** is a firewall attached to an EC2 instance, controlling ne
 - [Subnets](#subnets)
 - [CIDR IP](#cidr-ip)
 - [Elastic IPs](#elastic-ips)
+- [NACLs](#nacls)
 - [VPCs peering and transit gateways](#vpcs-peering-and-transit-gateways)
 - aws endpoint private links ???
 
@@ -347,6 +365,7 @@ Public ???
 - [Self-hosted Databases](#self-hosted-databases)
 - [Managed Databases](#managed-databases)
 - [RDS](#rds)
+- [Aurora](#aurora)
 - [RDS](#rds)
 - [Caching Databases](#caching-databases)
 - [Dynamo DB](#dynamo-db)

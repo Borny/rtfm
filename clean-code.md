@@ -1,9 +1,9 @@
 # Clean Code
 
-- Naming
-- Comments
-- Functions & Methods
-- Control Structures & Errors
+- [Naming](#naming)
+- [Comments](#comments)
+- [Functions & Methods](#functions--methods)
+- [Control Structures & Errors](#control-structures--errors)
 
 ---
 
@@ -11,9 +11,9 @@
 
 ---
 
-- Variables, Constants and Properties
-- Functions and Methods
-- Classes
+- [Variables, Constants and Properties](#variables-constants-and-properties)
+- [Functions and Methods](#functions-and-methods)
+- [Classes](#classes)
 
 ### Variables, Constants and Properties
 
@@ -37,8 +37,8 @@ i.e: `User | Product | Post | Admin | ...`
 
 The main idea for comments is to **avoid them**.
 
-- Bad comments
-- Good comments
+- [Bad comments](#bad-comments)
+- [Good comments](#good-comments)
 
 ### Bad comments
 
@@ -112,9 +112,9 @@ const send = () => {
 
 ---
 
-- Parameters
-- Levels of Abstraction
-- Pure & Side Effects
+- [Parameters](#parameters)
+- [Levels of Abstraction](#levels-of-abstraction)
+- [Pure & Side Effects](#pure--side-effects)
 
 ### Parameters
 
@@ -207,8 +207,8 @@ The **naming matters** as it should **imply** a side effect
 
 ---
 
-- General rules
-- Guards and fast fail
+- [General rules](#general-rules)
+- [Guards and fast fail](#guards-and-fast-fail)
 
 ### General rules
 

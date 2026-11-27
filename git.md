@@ -61,8 +61,8 @@ Current branch
 
 ## Log
 
-- log
-- reflog
+- [log](#log-1)
+- [reflog](#reflog)
 
 ### log
 
@@ -104,7 +104,7 @@ git push --set-upstream origin <branch-name>
 
 ## Commit
 
-- Amend
+- [Amend](#amend)
 
 ### Amend
 
@@ -285,6 +285,7 @@ done
 GitHub Pages allows the deployment of static websites and apps.
 
 - [VanillaJS/Vue.js](#vanillajsvuejs)
+- [Ionic / Angular](#ionic--angular)
 - Ionic - Angular
 
 ### VanillaJS/Vuejs

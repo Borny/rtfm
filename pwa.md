@@ -1,10 +1,10 @@
 # Progressive Web App - PWA
 
-- Application Manifest
-- Service Workers
-- Caching
-- IndexedDB
-- Background Sync
+- [Application Manifest](#application-manifest)
+- [Service Workers](#service-workers)
+- [Caching](#caching)
+- [IndexedDB](#indexeddb)
+- [Background Sync](#background-sync)
 - [Push Notifications](#push-notifications)
 
 Progressive Web App is a term.  
@@ -202,13 +202,13 @@ It should only be used to store HTML, CSS, JS and image files (no JSON files, us
 `caches` // refers to the overall cache storage. Allows us to open a subcache  
 `cache` // refers to a single cache
 
-- cache API
-- Static caching/precaching
-- Dynamic caching
-- Removing cache
-- On demand caching
-- Providing a fallback page
-- Caching Strategies
+- [cache API](#cache-api)
+- [Static caching/precaching](#static-cachingprecaching)
+- [Dynamic caching](#dynamic-caching)
+- [Removing cache](#removing-cache)
+- [On demand caching](#on-demand-caching)
+- [Providing a fallback page](#providing-a-fallback-page)
+- [Caching Strategies](#caching-strategies)
 
 ### cache API
 
@@ -373,10 +373,10 @@ self.addEventListener('fetch', function (event) {
 
 ### Caching Strategies
 
-- Cache only
-- Network only
-- Network with cache fallback
-- Cache then Network
+- [Cache only](#cache-only)
+- [Network only](#network-only)
+- [Network with cache fallback](#network-with-cache-fallback)
+- [Cache then Network](#cache-then-network)
 
 #### Cache Only
 

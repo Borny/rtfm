@@ -1,5 +1,6 @@
 # Zabbix
 
+- [Set up a server using Digital Ocean](#set-up-a-server-using-digital-ocean)
 - [About](#about)
 - [Install](#install)
 - [Uninstall](#uninstall)

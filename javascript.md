@@ -11,17 +11,23 @@
 - [Operators](#operators)
 - [Spread](#spread)
 - [Rest](#rest)
-- [&& / ||](#&&-||)
+- [&& / ||](#--)
 - [Decimal Base Exponents](#decimal-base-exponents)
 - [Variables](#variables)
 - [Functions](#functions)
 - [Loops](#loops)
 - [if statement](#if-statement)
+- [switch-case statement](#switch-case-statement)
 - [Operators tricks !! && || ??](#operators-tricks)
 - [DOM (Document Object Model)](#dom-document-object-model)
+- [Strings](#strings)
+- [toUpperCase](#touppercase)
+- [toLowerCase](#tolowercase)
 - [Arrays](#arrays)
 - [Map](#map)
+- [Map](#map-1)
 - [Set](#set)
+- [Set](#set-1)
 - [WeakSet](#weakset)
 - [WeakMap](#weakmap)
 - [Custom Hash Table](#custom-hash-table)
@@ -32,7 +38,10 @@
 - [setInterval()](#setinterval)
 - [location](#location)
 - [history](#history)
-- [RegExp](#regexp)
+- [navigator](#navigator)
+- [date](#date)
+- [error](#error-1)
+- [RegEx](#regex)
 - [Event Loop](#event-loop)
 - [Promise](#promise)
 - [Async / await](#async--await)
@@ -41,7 +50,8 @@
 - [Modules](#modules)
 - [File Reader](#file-reader)
 - [Hoisting](#hoisting)
-- [Time and Space Complexity](#time-and-space-complexity)
+- [Time Complexity](#time-complexity)
+- [Space Complexity](#space-complexity)
 
 ## Expression vs Statement
 
@@ -96,8 +106,8 @@ Will convert a number to a string with a defined number of decimal. Will also ro
 
 ## Importing scripts in HTML
 
-- defer
-- async
+- [defer](#defer)
+- [async](#async)
 
 Import the script in the head tag:
 `<script src='index.js'></script>`
@@ -688,7 +698,7 @@ The double exclamation marks:!! will coerce a value into a real boolean.
 - [Clone element](#clone-element)
 - [importNode()](#importnode)
 - [Remove element](#remove-element)
-- [data-\*](#data-*)
+- [data-\*](#data-)
 - [position](#position)
 - [element height](#element-height)
 - [element width](#element-width)
@@ -935,6 +945,7 @@ text.toLowerCase() = 'some text here'
 - [map()](#map)
 - [sort()](#sort)
 - [toSorted](#tosorted)
+- [reverse()](#reverse)
 - [toReverse()](#toreverse)
 - [filter()](#filter)
 - [reduce()](#reduce)
@@ -1170,6 +1181,7 @@ const mapName = new Map();
 - [get()](#get)
 - [has()](#has)
 - [delete()](#delete)
+- [clear()](#clear-1)
 - [clear()](#clear)
 - [size](#size)
 
@@ -1388,6 +1400,8 @@ module.exports = HashTable;
 
 - [Add](#add)
 - [Update](#update)
+- [Delete](#delete-1)
+- [Spread Operator](#spread-operator-1)
 - [Delete](#delete)
 - [Spread Operator](#spread-operator)
 - [Object assign()](#object-assign)
@@ -1395,6 +1409,8 @@ module.exports = HashTable;
 - [groupBy()](#groupby)
 - [Checking property existence](#checking-property-existence)
 - [this](#this)
+- [set](#set-2)
+- [get](#get-1)
 
 ```javascript
 const objectName = {
@@ -1537,18 +1553,18 @@ object.setKey; // 'value'
 
 ## Classes
 
-- Overview
-- Creating a class
-- Constructor method
-- Inheritance: Extending Classes
-- super()
-- static property
-- setter
-- getter
-- private property
-- getOwnPropertyDescriptor()
-- getOwnPropertyDescriptors()
-- defineProperty()
+- [Overview](#overview-1)
+- [Creating a class](#creating-the-class)
+- [Constructor method](#constructor-method)
+- [Inheritance: Extending Classes](#inheritance-extending-classes)
+- [super()](#super)
+- [static property](#static-property)
+- [setter](#setter)
+- [getter](#getter)
+- [private property](#private-property)
+- [getOwnPropertyDescriptor()](#getownpropertydescriptor)
+- [getOwnPropertyDescriptors()](#getownpropertydescriptors)
+- [defineProperty()](#defineproperty)
 
 ### Overview
 
@@ -1653,18 +1669,19 @@ Will set the properties of a property in an object
 
 ## Events
 
-- events list
-- event object
-- events in HTML
-- on() methods
-- eventListeners
-- removing eventListeners
-- preventDefault()
-- capturing
-- bubbling
-- propagation
-- triggering event programmatically
-- this
+- [events list](#events-list)
+- [event object](#event-object)
+- [events in HTML](#events-in-html)
+- [on() methods](#on-methods)
+- [eventListeners](#eventlisteners)
+- [removing eventListeners](#removing-eventlisteners)
+- [preventDefault()](#preventdefault)
+- [capturing](#capturing)
+- [bubbling](#bubbling)
+- [propagation](#propagation)
+- [triggering event programmatically](#triggering-event-programmatically)
+- [this](#this-1)
+- [drag and drop](#drag-and-drop)
 
 ### events list
 
@@ -1813,12 +1830,13 @@ The Event Loop will run and check to see if the call stack is empty and will the
 
 ## Promise
 
-- Overview
-- Resolving - then()
-- Error handling - catch()
-- Promise.race()
-- Promise.All()
-- Promise.allSettled()
+- [Overview](#overview-2)
+- [Resolving - then()](#resolving---then)
+- [Error handling - catch()](#error-handling---catch)
+- [finally()](#finally)
+- [Promise.race()](#promiserace)
+- [Promise.All()](#promiseall)
+- [Promise.allSettled()](#promiseallsettled)
 
 ### Overview
 
@@ -1897,13 +1915,13 @@ Promise.all([promise1(), promise2()]).then((dataOfTheFailedPromise) => {
 });
 ```
 
-### Promise.allResolved()
+### Promise.allSettled()
 
 Will return an array of objects [{status: '', value:''}] of all the promises results, resolved or rejected. A rejected promise will not cancel the other ones.
 
 ```javascript
-Promise.allResolved([promise1(), promise2()]).then((dataOfAllThePromises) => {
-  console.log(dataOfAllThePromises); // will return the data of the failed promise
+Promise.allSettled([promise1(), promise2()]).then((dataOfAllThePromises) => {
+  console.log(dataOfAllThePromises); // [{ status: "fulfilled", value: ... }, { status: "rejected", reason: ... }]
 });
 ```
 
@@ -1936,9 +1954,9 @@ async functionReturningThePromise = () =>{
 
 ## JSON
 
-- parse()
-- stringify()
-- xhr.responseType()
+- [parse()](#parse)
+- [stringify()](#stringify)
+- [xhr.responseType()](#xhrresponsetype)
 
 **Javascript Object Notation**
 Double quotes only around the keys and text types.
@@ -1982,9 +2000,9 @@ Creating a XMLHttpRequest object:
 `xhr.open('Http method','endPoint','data')` // will accept some arguments to configure the request.  
 Http methods:
 
-- GET
-- POST
-- DELETE
+- [GET](#get-2)
+- [POST](#post)
+- [DELETE](#delete-1)
 - PATCH
 - PUT
 
@@ -2037,13 +2055,14 @@ fetch("postURL", {
 
 ## Modules
 
-- HTML markup
-- export
-- default export
-- import
-- multi export
-- rename imports
-- dynamic imports
+- [HTML markup](#html-markup)
+- [export](#export)
+- [default export](#default-export)
+- [import](#import)
+- [multi export](#multi-export)
+- [rename imports](#rename-imports)
+- [dynamic imports](#dynamic-imports)
+- [globalThis](#globalthis)
 
 ### HTML markup
 

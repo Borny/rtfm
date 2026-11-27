@@ -3,34 +3,34 @@
 ```javascript
 ```
 
-- REPL
-- Event Loop
-- Import files
-- Export files
-- Create server
-- Auto restart of the server: nodemon
-- Request
-- CORS: Cross-Origin Resource Sharing
+- [REPL](#repl)
+- [Event Loop](#event-loop)
+- [Import files](#import-files)
+- [Export files](#export-files)
+- [Create server](#create-server)
+- [Auto restart of the server: nodemon](#auto-restart-from-the-server-nodemon)
+- [Request](#request)
+- [CORS: Cross-Origin Resource Sharing](#cors-cross-origin-resource-sharing)
 - [ExpressJs](#expressjs)
-- Response methods
-- Middleware
-- Router
-- Static files
-- Templating
-- Model View Controller (MVC)
-- Cookies
-- Sessions
-- Cross-Site Request Forgery (CSRF)
-- Showing errors
-- Mailing
+- [Response methods](#response-methods)
+- [Middleware](#middleware)
+- [Router](#router)
+- [Static files](#static-files)
+- [Templating](#templating)
+- [Model View Controller (MVC)](#model-view-controller-mvc)
+- [Cookies](#cookies)
+- [Sessions](#sessions)
+- [Cross-Site Request Forgery (CSRF)](#cross-site-request-forgery-csrf)
+- [Showing errors](#showing-errors)
+- [Mailing](#mailing)
 - Reset password
-- Validation
-- Error handling
-- File upload
-- REST API
-- Web Socket
-- GraphQL
-- Deploying AWS
+- [Validation](#validation)
+- [Error handling](#error-handling)
+- [File upload](#file-upload)
+- [REST API](#rest-api)
+- [Web Socket](#web-socket)
+- [GraphQL](#graphql)
+- [Deploying AWS](#deploying-aws)
 - [Password Hashing](#password-hashing)
 
 ---
@@ -158,9 +158,9 @@ This will start the node server and watch the file changes and restart the serve
 
 ---
 
-- Overview
-- body-parser
-- buffer
+- [Overview](#overview)
+- [body-parser](#body-parser)
+- [buffer](#buffer)
 
 ### Overview
 
@@ -249,11 +249,11 @@ server.listen(portNumber);
 
 ---
 
-- send
-- redirect
-- status
-- sendFile
-- status codes
+- [send](#send)
+- [redirect](#redirect)
+- [status](#status)
+- [sendFile](#sendfile)
+- [status codes](#status-code)
 
 ### Send
 
@@ -347,14 +347,14 @@ app.use('/add-product', (req, res, next) => {
 Methods:
 (they can be chained to the response function)
 
-- use
-- get
-- post
-- delete
-- patch
-- json
-- status
-- sendFile
+- [use](#use)
+- [get](#get)
+- [post](#post)
+- [delete](#delete)
+- [patch](#patch)
+- [json](#json)
+- [status](#status)
+- [sendFile](#sendfile)
 
 ### Use
 
@@ -380,8 +380,8 @@ Methods:
 
 ---
 
-- Overview
-- Targeting the root dir on every system
+- [Overview](#overview-1)
+- [Targeting the root dir on every system](#targeting-the-root-dir-on-every-system)
 
 Adds routing to the app that can be slipped into different files:  
 `const router = express.Router()`
@@ -476,9 +476,9 @@ Adding some html:
 
 ---
 
-- Models
-- Views
-- Controllers
+- [Models](#models)
+- [Views](#views)
+- [Controllers](#controllers)
 
 ### Models
 
@@ -731,11 +731,11 @@ Transfer Data instead of User Interfaces. They don't render views, only data.
 
 ### HTTP Methods
 
-- get
-- post
+- [get](#get)
+- [post](#post)
 - put
-- patch
-- delete
+- [patch](#patch)
+- [delete](#delete)
 
 ---
 

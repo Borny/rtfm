@@ -1,5 +1,8 @@
 # AWS SAM
 
+- [Steps](#steps)
+- [Create the servers](#create-the-servers)
+
 AWS Serverless Application Model
 
 Installation walkthrough:  

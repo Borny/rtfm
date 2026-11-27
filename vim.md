@@ -17,9 +17,9 @@ Exit with saving: **:wq** or **:x**
 
 ## Edit file
 
-- Delete line
-- Copy line
-- Paste
+- [Delete line](#delete-line)
+- [Copy line](#copy-line)
+- [Paste](#paste)
 
 Press the **i** key to enter editing mode  
 Press the **Esc** key to exit editing mode  

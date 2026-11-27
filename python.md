@@ -1,35 +1,35 @@
 # Python
 
-- Data Types
-- Print
-- Variables
-- Lists
-- Functions
-- Set
-- Tuple
-- Dictionary
-- Comments and Doc Strings
-- Loops
-- Conditional
-- Packages
-- Files
-- Errors
-- Object Oriented Programming (OOP)
-- Modules
+- [Data Types](#data-types)
+- [Print](#print)
+- [Variables](#variables)
+- [Lists](#lists)
+- [Functions](#functions)
+- [Set](#set)
+- [Tuple](#tuple)
+- [Dictionary](#dictionary)
+- [Comments and Doc Strings](#comments-and-doc-strings)
+- [Loops](#loops)
+- [Conditional](#conditional)
+- [Packages](#packages)
+- [Files](#files)
+- [Errors](#errors)
+- [Object Oriented Programming (OOP)](#object-oriented-programming-oop)
+- [Modules](#modules)
 
 ## Data Types
 
-- Number
-- Boolean
-- String
-- None
+- [Number](#number)
+- [Boolean](#boolean)
+- [String](#string)
+- [None](#none)
 
 ### Number
 
-- underscore
-- // operator
-- int()
-- float()
+- [underscore](#underscore)
+- [// operator](#-operator)
+- [int()](#int)
+- [float()](#float)
 
 Numbers can be **integers** or **floats**: 1, 2, 4556, 4.345.
 
@@ -66,8 +66,8 @@ number = 7 // 2 => will output 3
 
 ### String
 
-- Syntax
-- Methods
+- [Syntax](#syntax)
+- [Methods](#methods)
 
 #### Syntax
 
@@ -147,14 +147,15 @@ return_name()
 
 ## Lists
 
-- append()
-- pop()
-- len()
-- comprehension
-- copy
-- is and ==
-- all
-- any
+- [append()](#append)
+- [pop()](#pop)
+- [len()](#len)
+- [comprehension](#comprehension)
+- [copy](#copy)
+- [Copy a range](#copy-a-range)
+- [is and ==](#is-and-)
+- [all](#all)
+- [any](#any)
 
 **Lists** in Python are like **Arrays** in Javascript:  
 `some_list = [0, 23, True, 'some text', "some other text"]`  
@@ -269,9 +270,9 @@ any(second_list) # will return False
 
 ## Functions
 
-- About
-- Arguments
-- Unpacking arguments
+- [About](#about)
+- [Arguments](#arguments)
+- [Unpacking arguments](#unpacking-arguments)
 
 ### About
 
@@ -382,10 +383,10 @@ print(add_name_and_age('Spike', 28))
 
 ## Loops
 
-- for in
-- while
-- break
-- continue
+- [for in](#for-in)
+- [while](#while)
+- [break](#break)
+- [continue](#continue)
 
 ### for in
 
@@ -439,8 +440,8 @@ for alias in aliases:
 
 ## Conditional
 
-- operators
-- if - elif - else
+- [operators](#operators)
+- [if - elif - else](#if---elif---else)
 
 ### operators
 
@@ -473,7 +474,7 @@ print('S' not in power) # will print False
 
 ## Packages
 
-- Import
+- [Import](#import)
 
 ### Import
 
@@ -499,10 +500,10 @@ shuffle(...) # calling the imported method
 
 ## Files
 
-- Modes
-- write
-- read
-- with
+- [Modes](#modes)
+- [write](#write)
+- [read](#read)
+- [with](#with)
 
 ### Modes
 
@@ -556,13 +557,13 @@ except IOError:
 
 Using Classes groups all the variables and methods to a given feature and hence makes the code cleaner.
 
-- Define a Class
-- Special methods
-- Using a Constructor
-- Private attribute
-- Inheritance
-- Static
-- Property
+- [Define a Class](#define-a-class)
+- [Special methods](#special-methods)
+- [Using a Constructor](#using-a-constructor)
+- [Private attribute](#private-attribute)
+- [Inheritance](#inheritance)
+- [Static](#static-)
+- [Property](#property)
 
 ### Define a Class
 

@@ -375,6 +375,7 @@ if(!emails.length) {
 - [Unit Test Description](#unit-test-description)
 - [Speed up the tests](#speed-up-the-tests)
 - [Flow](#flow)
+- [Template](#template)
 
 ### Unit Test Description
 

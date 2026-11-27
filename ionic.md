@@ -1,14 +1,14 @@
 # IONIC
 
-- Project set up
-- Ionic components
-- Routing
-- Slot
-- Custom Event
-- Ionic alert controller
-- Modal
+- [Project set up](#project-set-up)
+- [Ionic components](#ionic-components)
+- [Routing](#routing)
+- [Slot](#slot)
+- [Custom Event](#custom-event)
+- [Ionic alert controller](#ionic-alert-controller)
+- [Modal](#modal)
 - Spinner
-- Action Sheet Controller
+- [Action Sheet Controller](#action-sheet-controller)
   
 ## Project set up
 
@@ -80,9 +80,9 @@ Opens the browser, usually at **localhost:8100**
 
 ## Routing
 
-- Tabs
-- Nav Controller
-- Side drawer
+- [Tabs](#tabs)
+- [Nav Controller](#navcontroller)
+- [Side drawer](#side-drawer)
 
 Routes/pages/links are not destroyed when navigating to a new page like with Angular but they are cached in Ionic.
 
