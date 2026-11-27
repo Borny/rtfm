@@ -8,7 +8,6 @@
 - [AWS Documentation](aws-doc.md)
 - [AWS SAM](aws-sam.md)
 - [AWS Transfer Family](aws-transfer-family.md)
-- [ChatGPT](chatGPT.md)
 - [Clean Code](clean-code.md)
 - [CSS](css.md)
 - [Deploy Firebase](deploy-firebase.md)
