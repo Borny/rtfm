@@ -13,6 +13,7 @@
 - [Deploy Firebase](deploy-firebase.md)
 - [Docker](docker.md)
 - [Git](git.md)
+- [Go](go.md)
 - [Heroku](heroku.md)
 - [HTML](html.md)
 - [Ionic](ionic.md)
